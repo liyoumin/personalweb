@@ -237,7 +237,7 @@ Awards:
 ---
 
 ## About Me
-I am Youmin Li (李友民), I was a PhD student at FRE-IFAS-UF. My research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I have multi-countries studies experiences, including China, South Korea, Germany, Belgium, Italy, Spain and U.S. I am looking for a suitable PhD position due to my USA student visa refusal and check delay problem. **RP:** See my **research proposal** [🔗](https://github.com/liyoumin/personalweb/blob/main/assets/media/PhD_interview.pdf "Open research proposal").
+I am Youmin Li (李友民), I was a PhD student at FRE-IFAS-UF. My research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I have multi-countries studies experiences, including China, South Korea, Germany, Belgium, Italy, Spain and U.S. I am looking for a suitable PhD position due to my USA student visa refusal and check delay problem. See my **research proposal** [🔗](https://github.com/liyoumin/personalweb/blob/main/assets/media/PhD_interview.pdf "Open research proposal").
 
 Current working papers: 
 - **Drought Impacts and Irrigation Buffers on Yield** — paper and presentation slides [🔗](https://liyoumin.github.io/personalweb/project/scikit/)
