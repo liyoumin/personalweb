@@ -238,7 +238,7 @@ Awards:
 
 ## About Me
 
-Youmin Li (李友民) was a PhD student in UF/IFAS EIAP. His research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I am looking for a funded PhD position due my current funding is unavaliable in Florida.
+Youmin Li (李友民) was a PhD student at FRE-IFAS-UF. His research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I am looking for a funded PhD position due my current funding is unavaliable in Florida.
 I have multi-countries studies experiences, including China, South Korea, Germany, Belgium, Italy, Spain and U.S. 
 Current working papers: International Trade-twin tariffs: {url: https://liyoumin.github.io/personalweb/publication/conference-paper/conference-paper.pdf }; 
 Olive Oil Consumption using Machine Learning Approach {url: https://liyoumin.github.io/personalweb/publication/preprint/preprint.pdf }; 
