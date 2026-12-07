@@ -237,12 +237,12 @@ Awards:
 ---
 
 ## About Me
-
-Youmin Li (李友民) was a PhD student at FRE-IFAS-UF. His research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I am looking for a funded PhD position due my current funding is unavaliable in Florida.
+I am Youmin Li (李友民), I was a PhD student at FRE-IFAS-UF. My research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I am looking for a suitable PhD position due to my USA student visa refusal and check delay problem. See my research proposal [🔗](https://github.com/liyoumin/personalweb/blob/main/assets/media/PhD_interview.pdf "Open research proposal").
 I have multi-countries studies experiences, including China, South Korea, Germany, Belgium, Italy, Spain and U.S. 
-Current working papers: International Trade-twin tariffs: {url: https://liyoumin.github.io/personalweb/publication/conference-paper/conference-paper.pdf }; 
+Current working papers: 
+Drought Impacts on Alfalfa {paper and presentation slides url: https://liyoumin.github.io/personalweb/project/scikit/ }.
+International Trade-twin tariffs: {url: https://liyoumin.github.io/personalweb/publication/conference-paper/conference-paper.pdf }; 
 Olive Oil Consumption using Machine Learning Approach {url: https://liyoumin.github.io/personalweb/publication/preprint/preprint.pdf }; 
-Drought Impacts on Alfalfa {paper and presentation slides url: https://liyoumin.github.io/personalweb/project/scikit/ };
 
 ---
 <details style="display:inline-block;">
