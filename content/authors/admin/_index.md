@@ -47,8 +47,8 @@ interests:
   - ML, IoT, GIS and RS Application in Agricultre
 
 education:
-  - area: Ph.D. Agricultural Food & Resource Economics and Certificate - Applications in AI-based SmartAg Systems
-    institution: University of Florida (dropped out due visa renewal problem and funding unavaliable Satate Bill)
+  - area: Ph.D. Agricultural Food & Resource Economics and Certificate - Applications in AI-based Smart Agriculture Systems
+    institution: University of Florida (dropped out due to Florida Satate Bill)
     date_start: 2024-08-01
     date_end: 
     summary: |
@@ -237,7 +237,7 @@ Awards:
 ---
 
 ## About Me
-I am Youmin Li (李友民), I was a PhD student at FRE-IFAS-UF. My research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I have multi-countries studies experiences, including China, South Korea, Germany, Belgium, Italy, Spain and U.S. I am looking for a suitable PhD position due to my USA student visa refusal and check delay problem. See my **research proposal** [🔗](https://github.com/liyoumin/personalweb/blob/main/assets/media/PhD_interview.pdf "Open research proposal").
+I am Youmin Li (李友民), I was a PhD student at FRE-IFAS-UF. My research interests include interdisplinary of Agricultural economics, ML, IoT, and GIS application in Agriculture. I have multi-countries studies experiences, including China, South Korea, Germany, Belgium, Italy, Spain and U.S. I am looking for a suitable PhD position due to Florida state bill(SB) and student visa check delay problem. See my **research proposal** [🔗](https://github.com/liyoumin/personalweb/blob/main/assets/media/PhD_interview.pdf "Open research proposal").
 
 Current working papers: 
 - **Drought Impacts and Irrigation Buffers on Yield** — paper, poster, policy brief and presentation [🔗](https://liyoumin.github.io/personalweb/project/scikit/)
