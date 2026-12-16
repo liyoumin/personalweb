@@ -1,49 +1,58 @@
 ---
-title: Global PhD & Master's Admissions & Relocation Services
-summary: Individual guidance for funded PhD and top-200 master's applications, scholarships, visas, and settling abroad.
+title: 全球硕博申请与安家服务 | Graduate Admissions & Relocation
+summary: 以亲身留学与奖学金经历，为你定制硕博申请、资助与安家方案。 | Personalized graduate applications, funding searches, and relocation support informed by international study experience.
 date: 2026-12-16
 type: docs
 weight: 20
-service_label: Graduate admissions
-service_price: ¥200 consultation · ¥500–6,000 packages
-service_language: English
-service_cta: Explore admissions support
+service_label: 留学申请 · Graduate admissions
+service_price: ¥200 咨询 / consultation · ¥500–6,000 申请套餐 / packages
+service_language: 中文 / English
+service_highlight: Erasmus Mundus 奖学金 · 美国全额资助博士经历 | Scholarship and funded PhD experience
+service_policy: "获博士录取但未获约定资助，退80%约定申请服务费 | PhD offer without agreed funding: 80% service-fee refund"
+service_cta: 了解申请与保障 | Explore support & terms
 tags:
   - PhD Applications
   - Master's Applications
   - Relocation
 ---
 
-## Plan your next degree
+## 为下一段留学旅程，找到适合你的路径 | Your next degree, your own path
 
-Personal guidance for graduate study in the **United States, United Kingdom, Canada, Australia, New Zealand, and Europe**, drawing on my experience as an Erasmus Mundus scholarship recipient and a funded doctoral student in the United States.
+从 **Erasmus Mundus 奖学金硕士到美国全额资助博士**，结合在美国、英国、比利时、德国及韩国首尔的学习与生活经历，为你提供专业、耐心、预算友好的个性化申请支持。
 
-Support covers program selection, scholarship searches, application planning, personal statements, CVs, research proposals, faculty outreach, and interview preparation.
+Drawing on my **Erasmus Mundus scholarship and funded doctoral study in the United States**, plus study and life in the US, UK, Belgium, Germany, and Seoul, South Korea, I offer friendly, professional guidance shaped around your goals and budget.
 
-## Countries, funding, and subject areas
+[查看获奖记录 | View awards]({{< relref "/experience" >}}#awards)
 
-- **Erasmus Mundus Joint Master's programs**: identify suitable programs and prepare scholarship applications.
-- **European options**: explore Germany, France, Luxembourg, Italy, Spain, Finland, Belgium, the Netherlands, Denmark, Sweden, and Norway, with attention to tuition waivers, scholarships, and lower-cost routes. Tuition and funding depend on the institution, program, intake, and applicant's fee status.
-- **Specialist subjects**: Economics, Business, Agricultural Economics, Environmental Sciences, GIS / Remote Sensing, and Artificial Intelligence.
+## 你可以获得的支持 | How I can help
 
-## Application commitments
+- **申请规划 | Applications**：选校、奖学金检索、时间安排、个人陈述、CV、研究计划、联系导师及面试准备。 Program selection, funding searches, application planning, personal statements, CVs, research proposals, faculty outreach, and interview preparation.
+- **目的地与资助 | Destinations & funding**：美国、英国、加拿大、澳大利亚、新西兰及欧洲；Erasmus Mundus 联合硕士奖学金，以及德国、法国、卢森堡、意大利、西班牙、芬兰、比利时、荷兰、丹麦、瑞典和挪威的奖学金、学费减免及低成本路径。 Explore the US, UK, Canada, Australia, New Zealand, Erasmus Mundus scholarships, and tuition waivers and funding options in Germany, France, Luxembourg, Italy, Spain, Finland, Belgium, the Netherlands, Denmark, Sweden, and Norway. Fees and eligibility depend on the institution, program, intake, and applicant status.
+- **专业方向 | Subject areas**：经济学、商科、农业经济、环境科学、GIS / 遥感、人工智能。 Economics, Business, Agricultural Economics, Environmental Sciences, GIS / Remote Sensing, and AI.
+- **录取后安家 | After admission**：签证材料准备、校外住房与租房检索，以及符合条件时的国际驾驶许可申请指引。 Visa application preparation, off-campus housing searches, room rentals, and international driving permit guidance where eligible; issuance remains with the relevant authorities.
 
-The target list, ranking edition, application scope, funding criteria, and applicable service fees are agreed in writing before a package begins.
+## 费用与服务承诺 | Pricing & commitments
 
-| Package | Commitment |
-| --- | --- |
-| Funded PhD applications | **80% refund of the agreed application service fee** if admission is obtained without the agreed funding support. |
-| Master's applications | **Guaranteed admission to a QS or THE top-200 university**, under the agreed package terms; a funding target of **50% or more of admitted programs offering scholarships or funding**. |
+- **一对一咨询：200 元 / 次；申请套餐：500–6,000 元。** 根据学位、申请数量及服务范围确认报价。 **Consultation: 200 RMB per session; application packages: 500–6,000 RMB**, tailored to degree level, program count, and scope.
+- **全奖博士申请**：获得录取但未获得约定资助时，**退还约定申请服务费的 80%**。 **Funded PhD applications**: an offer without the agreed funding support qualifies for an **80% refund of the agreed application service fee**.
+- **硕士申请**：按书面套餐条款，**保障 QS 或 THE 前 200 高校录取**；以 **50% 及以上录取项目提供奖学金或资助**为目标。 **Master's applications**: **guaranteed admission to a QS or THE top-200 university** under the written package terms, with a funding target of **50% or more of admitted programs offering scholarships or funding**.
 
-The admissions commitment is a service commitment under the agreed package; universities make their own admission and funding decisions. Any remedy if the master's admission target is missed is set out in the written agreement.
+开始前书面确认目标院校、排名版本、申请范围、资助标准、费用及退款条件；硕士录取目标未达成时的处理方式亦以书面约定为准。院校独立决定录取与资助。
 
-## After admission
+Before work begins, we agree in writing on the target list, ranking edition, scope, funding criteria, fees, and refund terms, including any remedy if the master's admission target is missed. Universities make their own admission and funding decisions.
 
-One-stop assistance with visa application preparation, off-campus housing searches and room rentals, and guidance on international driving permit applications where eligible. Issuance and eligibility depend on the relevant authorities.
+## 开始聊聊你的计划 | Let's discuss your plans
 
-## Pricing and consultation
+请告知目标学位、专业、国家、入学时间及方便沟通的时段（注明时区）。 Share your intended degree, subject, destination, intake, and preferred meeting times with your time zone.
 
-- **Scheduled one-to-one consultation: 200 RMB per session.**
-- **Application packages: 500–6,000 RMB**, depending on the degree, number of programs, and scope of support.
+[邮件预约 | Request a consultation](mailto:liyoumin@ufl.edu?subject=Graduate%20admissions%20consultation) · [联系我 | Contact]({{< relref "/services/" >}}#contact)
 
-[Request a consultation by email](mailto:liyoumin@ufl.edu?subject=Graduate%20admissions%20consultation). Please include your intended degree, subject, target countries, intake, and a few preferred meeting times with your time zone.
+## 预约咨询 | Schedule a consultation
+
+通过下方 Zoom 日历预约 **1 小时留学咨询，200 元 / 次**。请核对所显示的时区；如需北京时间，选择中国时间（UTC+8）。完成预约后，Zoom 会自动发送确认邮件和本次会议的专属链接；预约后可通过 Wise 支付约定金额。
+
+Book a **1-hour admissions consultation for 200 RMB** in the Zoom calendar below. Check the displayed time zone and select China time (UTC+8) for Beijing if needed. Zoom automatically emails your booking confirmation and a unique meeting link. After booking, pay the agreed amount through Wise.
+
+{{< service-booking lang="en" kind="consultation" >}}
+
+{{< service-payment lang="zh" >}}
