@@ -1,5 +1,5 @@
 ---
-title: International (Agricultural) Development Police
+title: International (Agriculture) Development Policy
 summary: Easily learn Smart Agricultal Technonlgy (Internet of Thing) and C++ coding for data process!
 date: 2025-01-20
 type: docs
