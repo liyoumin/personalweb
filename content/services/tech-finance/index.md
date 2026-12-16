@@ -1,6 +1,6 @@
 ---
 title: 技术研发、学术润色与财税服务 | Technology, Academic & Financial Services
-summary: R / Python 数据分析与培训、学术论文润色、企业财税与外贸财务，以及汽车电机控制和嵌入式 C++ 开发。 | Data, academic, accounting, and embedded engineering support.
+summary: 持有会计专业技术初级资格与外经贸业务员专业证书，提供企业财税、外贸财务、R / Python 数据分析、学术润色及嵌入式开发服务。 | Accounting and foreign trade certificate holder offering financial, data, academic, and embedded engineering services.
 date: 2026-12-16
 type: docs
 weight: 40
@@ -13,6 +13,22 @@ tags:
   - Accounting & Tax
   - Embedded C++
 ---
+
+## 专业资质 | Professional qualifications
+
+**持证提供会计与外贸相关服务。 | Accounting and foreign trade qualifications supporting the services below.**
+
+### 会计专业技术资格（初级） | Accounting Professional Qualification - Junior Level
+
+- **批准颁发部门 | Approving authorities**：中华人民共和国人力资源和社会保障部、财政部 | Ministry of Human Resources and Social Security and Ministry of Finance, People's Republic of China.
+- **批准日期 | Approval date**：2019-05-19.
+- **管理号 | Management number**：`21938015702779`.
+
+### 外经贸业务员专业证书 | Foreign Trade and Economy Salesman Certificate
+
+- **颁发机构 | Issuer**：中国对外贸易经济合作企业协会 | China Shipper's Association.
+- **授证日期 | Conferment date**：2020-08-12.
+- **证书编号 | Certificate number**：`0142010756`.
 
 ## 大数据处理与编程培训 | Data & coding
 
@@ -27,11 +43,6 @@ tags:
 **English**: Language editing, structural revision, response-to-reviewer support, and journal submission guidance for academic manuscripts and technical reports. Authors retain responsibility for their research, analysis, and final submission.
 
 ## 企业财务、税务与外贸财务 | Accounting, tax & trade
-
-**专业资质 | Certifications**
-
-- 中国初级会计师证书 | Junior Accountant of China：`21938015702779`。
-- 外贸经济业务员资格证书 | Foreign Trade and Economic Salesman Certification：`0142010754`。
 
 **中文**：企业日常账务与报表编制、预算规划、税务申报及退税咨询，以及跨境外贸财务核算和国际结算支持。具体服务范围按企业所在地、业务需求和适用要求确认。
 
