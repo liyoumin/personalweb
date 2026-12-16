@@ -285,6 +285,10 @@
   box-sizing: border-box;
   align-items: stretch;
 }
+#services-introduction { padding-top: 3rem; padding-bottom: 1.5rem; }
+#enquiry,
+#consultation { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+#contact { padding-top: 3rem; padding-bottom: 3rem; }
 #services-introduction .prose,
 #enquiry .prose,
 #consultation .prose,
