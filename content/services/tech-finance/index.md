@@ -14,6 +14,8 @@ tags:
   - Embedded C++
 ---
 
+## 企业财务、税务与外贸财务 | Accounting, tax & trade
+
 ## 专业资质 | Professional qualifications
 
 **持证提供会计与外贸相关服务。 | Accounting and foreign trade qualifications supporting the services below.**
@@ -30,6 +32,10 @@ tags:
 - **授证日期 | Conferment date**：2020-08-12.
 - **证书编号 | Certificate number**：`0142010756`.
 
+**中文**：企业日常账务与报表编制、预算规划、税务申报及退税咨询，以及跨境外贸财务核算和国际结算支持。具体服务范围按企业所在地、业务需求和适用要求确认。
+
+**English**: Bookkeeping and financial statement preparation, budgeting, tax filing and refund support, cross-border trade accounting, and international settlement assistance. The scope is agreed for the relevant jurisdiction and business needs.
+
 ## 大数据处理与编程培训 | Data & coding
 
 **中文**：基于 **R 和 Python** 的大规模数据清洗、计量经济建模、空间数据分析、机器学习，以及实战编程培训和项目协作。
@@ -42,15 +48,10 @@ tags:
 
 **English**: Language editing, structural revision, response-to-reviewer support, and journal submission guidance for academic manuscripts and technical reports. Authors retain responsibility for their research, analysis, and final submission.
 
-## 企业财务、税务与外贸财务 | Accounting, tax & trade
-
-**中文**：企业日常账务与报表编制、预算规划、税务申报及退税咨询，以及跨境外贸财务核算和国际结算支持。具体服务范围按企业所在地、业务需求和适用要求确认。
-
-**English**: Bookkeeping and financial statement preparation, budgeting, tax filing and refund support, cross-border trade accounting, and international settlement assistance. The scope is agreed for the relevant jurisdiction and business needs.
 
 ## 汽车电机控制与嵌入式开发 | Motor control & embedded C++
 
-**中文**：新能源汽车及工业电机的编码配置、固件升级、故障诊断与修复，以及基于 **C++** 的单片机（MCU）开发和无线遥控系统设计。
+**中文**： 家用汽车电机的编码配置、固件升级、故障诊断与修复，以及基于 **C++** 的单片机（MCU）开发和无线遥控系统设计。
 
 **English**: Coding and configuration, firmware upgrades, fault diagnostics and repair for automotive and industrial electric motor systems, plus **C++ microcontroller programming** and wireless remote-control system development.
 
