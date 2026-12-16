@@ -19,6 +19,8 @@ sections:
 
         **GRE 332 · TOEFL 104 · Erasmus Mundus scholarship recipient · Funded doctoral study in the United States**
 
+        **会计专业技术资格（初级） · 外经贸业务员专业证书 | Accounting Professional Qualification (Junior Level) · Foreign Trade and Economy Salesman Certificate**
+
         Choose a service below for details and pricing, or [email me](mailto:liyoumin@ufl.edu) to discuss your needs.
     design:
       columns: '1'
