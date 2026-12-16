@@ -1,0 +1,11 @@
+{{ $item := .item }}
+<article class="service-card">
+  <p class="service-card-label">{{ $item.Params.service_label }}</p>
+  <h3><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h3>
+  <p class="service-card-summary">{{ $item.Params.summary | plainify }}</p>
+  <div class="service-card-details">
+    <p>{{ $item.Params.service_price }}</p>
+    <p>{{ $item.Params.service_language }}</p>
+  </div>
+  <a class="service-card-link" href="{{ $item.RelPermalink }}">{{ $item.Params.service_cta }}</a>
+</article>
