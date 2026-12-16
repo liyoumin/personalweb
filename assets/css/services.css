@@ -276,6 +276,34 @@
 }
 .service-wechat figcaption { margin-top: .8rem; font-size: .95rem; }
 .service-wechat > a { display: inline-block; margin-top: .5rem; font-size: .8rem; }
+#services-introduction > .max-w-prose,
+#enquiry > .max-w-prose,
+#consultation > .max-w-prose,
+#contact > .max-w-prose {
+  width: 100%;
+  max-width: 72rem;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+#services-introduction .prose,
+#enquiry .prose,
+#consultation .prose,
+#contact .prose { width: 100%; max-width: none; }
+#services-introduction .service-hero,
+#contact .service-contact,
+#enquiry .service-enquiry,
+#consultation .service-overview-booking {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+#services-introduction details { color: var(--service-muted); font-size: .9rem; }
+#services-introduction summary { cursor: pointer; font-weight: 600; }
+.service-enquiry .service-enquiry-honey { display: none; }
+.service-enquiry button:disabled { cursor: wait; opacity: .6; }
+.service-enquiry [hidden] { display: none; }
 @media (max-width: 640px) {
   .service-card-grid { grid-template-columns: minmax(0, 1fr); }
   .service-card,
