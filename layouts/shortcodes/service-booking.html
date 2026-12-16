@@ -1,62 +1,17 @@
 {{ $zh := eq (.Get "lang") "zh" }}
-{{ $id := printf "service-booking-%d" .Ordinal }}
-<section class="service-booking" data-service-booking data-language="{{ if $zh }}zh{{ else }}en{{ end }}" aria-label="{{ if $zh }}课程预约日历{{ else }}Tutoring appointment calendar{{ end }}">
-  <p class="service-booking-intro">{{ if $zh }}选择意向时段，准备预约邮件。所有时间以北京时间（UTC+8）为准。{{ else }}Choose a preferred time and prepare an appointment request. All selections use Beijing time (UTC+8).{{ end }}</p>
-  <form hidden>
-    <div class="service-booking-fields">
-      <label for="{{ $id }}-date">{{ if $zh }}日期（北京时间）{{ else }}Date (Beijing){{ end }}
-        <input id="{{ $id }}-date" name="date" type="date" required>
-      </label>
-      <label for="{{ $id }}-time">{{ if $zh }}开始时间（整点）{{ else }}Start time (hourly){{ end }}
-        <select id="{{ $id }}-time" name="time" required>
-          {{ range seq 0 23 }}
-            <option value="{{ printf "%02d:00" . }}"{{ if eq . 9 }} selected{{ end }}>{{ printf "%02d:00" . }}</option>
-          {{ end }}
-        </select>
-      </label>
-      <label for="{{ $id }}-duration">{{ if $zh }}时长{{ else }}Duration{{ end }}
-        <select id="{{ $id }}-duration" name="duration">
-          <option value="1">{{ if $zh }}1 小时{{ else }}1 hour{{ end }}</option>
-          <option value="2">{{ if $zh }}2 小时{{ else }}2 hours{{ end }}</option>
-          <option value="3">{{ if $zh }}3 小时{{ else }}3 hours{{ end }}</option>
-        </select>
-      </label>
-      <label for="{{ $id }}-subject">{{ if $zh }}辅导科目{{ else }}Subject{{ end }}
-        <select id="{{ $id }}-subject" name="subject">
-          <option>GRE</option>
-          <option>TOEFL</option>
-          <option>IELTS</option>
-          <option>{{ if $zh }}大学英语四六级（CET-4/6）{{ else }}CET-4 / CET-6{{ end }}</option>
-          <option>{{ if $zh }}线性代数{{ else }}Linear algebra{{ end }}</option>
-          <option>{{ if $zh }}微积分 / 高等数学{{ else }}Calculus{{ end }}</option>
-          <option>{{ if $zh }}数学竞赛{{ else }}Mathematics competitions{{ end }}</option>
-          <option>{{ if $zh }}高考数学与理科综合{{ else }}Gaokao mathematics & science{{ end }}</option>
-        </select>
-      </label>
-      <label for="{{ $id }}-format">{{ if $zh }}授课形式{{ else }}Format{{ end }}
-        <select id="{{ $id }}-format" name="format">
-          <option>{{ if $zh }}线上{{ else }}Online{{ end }}</option>
-          <option>{{ if $zh }}线下（地点另行确认）{{ else }}In person (location to be agreed){{ end }}</option>
-        </select>
-      </label>
-      <label for="{{ $id }}-notes" class="service-booking-wide">{{ if $zh }}学习目标与补充说明（选填）{{ else }}Goals and notes (optional){{ end }}
-        <textarea id="{{ $id }}-notes" name="notes" rows="3" maxlength="1200"></textarea>
-      </label>
-    </div>
-    <p class="service-booking-summary" data-booking-summary role="status" aria-live="polite"></p>
-    <button type="submit" class="service-booking-button">{{ if $zh }}生成预约邮件{{ else }}Prepare request email{{ end }}</button>
-  </form>
-  <div data-booking-draft hidden>
-    <p data-booking-status role="status"></p>
-    <label for="{{ $id }}-draft">{{ if $zh }}预约邮件正文（可复制）{{ else }}Request text (ready to copy){{ end }}</label>
-    <textarea id="{{ $id }}-draft" data-booking-text rows="10" readonly></textarea>
-    <a class="service-booking-button" data-booking-email>{{ if $zh }}打开邮件应用{{ else }}Open email app{{ end }}</a>
-  </div>
-  <p class="service-booking-note">{{ if $zh }}预约须经邮件确认。也可直接发邮件至{{ else }}Appointments are confirmed by email. You can also contact{{ end }} <a href="mailto:liyoumin@ufl.edu">liyoumin@ufl.edu</a>{{ if $zh }}。{{ else }}.{{ end }}</p>
-</section>
-{{ if not (.Page.Scratch.Get "service-booking-script") }}
-  {{ .Page.Scratch.Set "service-booking-script" true }}
-  {{ with resources.Get "js/service-booking.js" | minify | fingerprint }}
-    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
+{{ $consult := eq (.Get "kind") "consultation" }}
+<section class="service-booking service-scheduler" aria-label="{{ if $consult }}{{ if $zh }}Zoom 留学咨询预约{{ else }}Zoom admissions consultation booking{{ end }}{{ else }}{{ if $zh }}Zoom 辅导课程预约{{ else }}Zoom tutoring booking{{ end }}{{ end }}">
+  {{ if $zh }}
+  <p class="service-booking-intro" lang="zh">在 Zoom 日历中选择适合你的时段，每次预约 <strong>1 小时</strong>。{{ if $consult }}咨询费为 <strong>200 元人民币 / 次</strong>。{{ else }}辅导费用为 <strong>200–500 元人民币 / 小时</strong>，具体报价按课程确认。{{ end }}</p>
   {{ end }}
-{{ end }}
+  <p class="service-booking-intro" lang="en">Choose a convenient time in the Zoom calendar. Each booking is <strong>1 hour</strong>. {{ if $consult }}Consultations cost <strong>RMB 200 per session</strong>.{{ else }}Tutoring costs <strong>RMB 200–500 per hour</strong>, with the final rate agreed for your course.{{ end }}</p>
+  <a class="service-booking-button" href="https://scheduler.zoom.us/youmin-li/youmin-services" target="_blank" rel="noopener noreferrer">{{ if $zh }}打开 Zoom 预约日历 | Book a Zoom session{{ else }}Choose a time & book on Zoom{{ end }}</a>
+  {{ if $zh }}
+  <p class="service-booking-note" lang="zh">时区以日历页面显示为准；需要北京时间时，请选择中国时间（UTC+8）。填写你的邮箱并完成预约后，Zoom 会自动发送确认邮件和本次会议的专属链接。</p>
+  {{ end }}
+  <p class="service-booking-note" lang="en">Check the time zone shown in the calendar; select China time (UTC+8) for Beijing. After you enter your email and complete the booking, Zoom sends a confirmation email with a unique meeting link.</p>
+  {{ if $zh }}
+  <p class="service-booking-note" lang="zh">预约后，请按约定金额通过 <a href="https://wise.com/pay/me/youminl4" target="_blank" rel="noopener noreferrer">Wise 付款</a>。有课程、时长或其他安排的问题，请联系 <a href="mailto:liyoumin@ufl.edu">liyoumin@ufl.edu</a>。</p>
+  {{ end }}
+  <p class="service-booking-note" lang="en">After booking, <a href="https://wise.com/pay/me/youminl4" target="_blank" rel="noopener noreferrer">pay the agreed amount through Wise</a>. For questions about your course, duration, or other arrangements, contact <a href="mailto:liyoumin@ufl.edu">liyoumin@ufl.edu</a>.</p>
+</section>
