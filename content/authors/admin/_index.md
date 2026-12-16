@@ -227,13 +227,16 @@ Awards:
     summary: |
       $500 for the AAEA 2025 in Denver, CO; $500 for the AAEA 2026 in Kansas city, MO.
     
-  - title: 3rd. Prize of the 12th National University Mathematics Competition 
-    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-    date: '2019-12-31'
-    awarder: "Chinese Mathematical Association (CMA)"
+  - title: "Third Prize - 12th Chinese Mathematics Competitions (CMC)"
+    url: "https://liyoumin.github.io/personalweb/uploads/cmc-mathematics-award.pdf"
+    certificate_url: "https://liyoumin.github.io/personalweb/uploads/cmc-mathematics-award.pdf"
+    # Certificate gives December 2020; the day is a placeholder for month-only display.
+    date: '2020-12-01'
+    awarder: "中国数学会 | Chinese Mathematical Society"
     icon: "award"
     summary: |
-      National-level mathematics competition award.
+      第十二届全国大学生数学竞赛（非数学类）三等奖。
+      Third prize in the non-mathematics category, awarded to Youmin Li of Lanzhou University. Certificate issued December 2020.
 ---
 
 ## About Me
