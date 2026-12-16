@@ -1,15 +1,15 @@
 ---
-title: 英语与数学辅导 | English & Mathematics
-summary: GRE、TOEFL、IELTS、四六级与大学数学、高考理科辅导，按基础与目标定制课程。 | Personal tutoring for English exams, mathematics, competitions, and Gaokao science.
+title: 英语与数学辅导 
+summary: GRE、TOEFL、IELTS、四六级与大学数学、高考理科辅导，按基础与目标定制课程。
 date: 2026-12-16
 type: docs
 weight: 10
 service_label: 学术辅导 · Tutoring
 service_price: ¥200–500 / 小时
 service_language: 中文 / English
-service_cta: 了解课程与预约 | Explore tutoring
-service_highlight: 高中数学教师资格 · CMC 三等奖 | Mathematics teaching qualification · CMC third prize
-service_policy: 高考未达约定目标全退；数学竞赛未达约定奖项退80%（按协议） | Target-based refunds under agreed terms.
+service_cta: 了解课程与预约 
+service_highlight: 高中数学教师资格 · 全国大学生数学竞赛获奖 | Mathematics teaching qualification · National College CMC prize
+service_policy: 高考未达约定目标全退；数学竞赛未达约定奖项退70%（按协议） | Target-based refunds under agreed terms.
 tags:
   - English Exams
   - Mathematics
@@ -25,8 +25,8 @@ Personal, patient tutoring built around your starting point, goals, and budget. 
 - **英语考试成绩**：GRE **332**，TOEFL **104**。
 - **学术背景**：985 高校本科；获欧盟 **Erasmus Mundus 奖学金**攻读硕士；在美国攻读全额资助博士，曾获 Purdue、UF、VT、CSU 的博士录取。
 - **国际学习与生活经历**：美国、英国、韩国首尔、比利时和德国；海外学习以英语进行。
-- **数学竞赛经历**：全国大学生数学竞赛（CMC）获奖经历，详见 [数学竞赛获奖记录]({{< relref "/experience" >}}#awards)。
-- **教师资质**：持有高级中学数学教师资格证，相关考试全科一次性通过。
+- **数学竞赛经历**：全国大学生数学竞赛（CMC）获奖经历，详见 [获奖记录]({{< relref "/experience" >}}#awards)。
+- **教师资质**：高级中学数学教师资格笔试考试全部通过。
 
 [查看完整获奖记录 | View my awards]({{< relref "/experience" >}}#awards)
 
@@ -45,7 +45,7 @@ Personal, patient tutoring built around your starting point, goals, and budget. 
 **200–500 元人民币 / 小时**，根据科目难度、课程内容及一对一或班型确定，开始辅导前确认报价。
 
 - **高考理科辅导**：按约定完成辅导计划后，若成绩未达到双方事先明确的 **985 高校目标录取分数线，全额退还对应辅导学费**。
-- **本科及高中数学竞赛**：按约定完成辅导并参加约定赛事，若未获得 **省级三等奖及以上，退还对应辅导学费的 80%**。
+- **本科及高中数学竞赛**：按约定完成辅导并参加约定赛事，若未获得 **省级三等奖及以上，退还对应辅导学费的 70%**。
 
 报名前书面确认适用课程、考试或赛事、地区与年份、目标分数线、学习计划及退款范围。
 
