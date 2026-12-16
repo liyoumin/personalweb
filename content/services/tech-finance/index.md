@@ -1,5 +1,5 @@
 ---
-title: 技术研发、学术润色与财税服务 | Technology, Academic & Financial Services
+title: 农业科技研发、网页开发、学术文章与财税服务 | Professional AI-based Agricultural Technology, Website developing, Academic support & Financial Services
 summary: 持有会计专业技术初级资格与外经贸业务员专业证书，提供企业财税、外贸财务; 网站开发, 空间数据可视化(AcrGIS and Acrpy); R / Python 数据分析、学术润色及嵌入式开发服务。 | Accounting and foreign trade certificate holder offering financial; business/academic website developing, spatial data visualization; academic paper support, and embedded engineering services.
 date: 2024-12-16
 type: docs
