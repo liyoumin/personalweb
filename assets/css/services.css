@@ -1,0 +1,161 @@
+.service-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 72rem;
+}
+.service-card,
+.service-booking {
+  --service-border: #cbd5e1;
+  --service-bg: #fff;
+  --service-text: #172f2a;
+  --service-muted: #475569;
+  --service-accent: #047857;
+  --service-soft: #ecfdf5;
+  color: var(--service-text);
+}
+.dark .service-card,
+.dark .service-booking {
+  --service-border: #475569;
+  --service-bg: #18212c;
+  --service-text: #f1f5f9;
+  --service-muted: #cbd5e1;
+  --service-accent: #6ee7b7;
+  --service-soft: #12372d;
+  color-scheme: dark;
+}
+.service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  padding: 1.75rem;
+  border: 1px solid var(--service-border);
+  border-top: 4px solid var(--service-accent);
+  border-radius: .75rem;
+  background: var(--service-bg);
+}
+.service-card p { margin: 0; }
+.service-card .service-card-label {
+  color: var(--service-accent);
+  font-size: .875rem;
+  font-weight: 650;
+  letter-spacing: .04em;
+}
+.service-card h3 {
+  margin: .75rem 0;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.service-card h3 a { color: inherit; text-decoration: none; }
+.service-card .service-card-summary {
+  color: var(--service-muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.service-card-details {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  font-size: .875rem;
+  line-height: 1.7;
+}
+.service-card-details p:first-child { font-weight: 650; }
+.service-card-details p + p { color: var(--service-muted); }
+.service-card .service-card-link {
+  margin-top: 1rem;
+  align-self: flex-start;
+  color: var(--service-accent);
+  font-size: 1rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.service-card a:focus-visible,
+.service-booking a:focus-visible,
+.service-booking button:focus-visible,
+.service-booking input:focus-visible,
+.service-booking select:focus-visible,
+.service-booking textarea:focus-visible {
+  outline: 3px solid var(--service-accent);
+  outline-offset: 4px;
+}
+.service-booking {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border: 1px solid var(--service-border);
+  border-radius: .75rem;
+  background: var(--service-bg);
+  font-size: 1rem;
+  line-height: 1.6;
+  color-scheme: light;
+}
+.service-booking [hidden] { display: none !important; }
+.service-booking .service-booking-intro { margin: 0 0 1.25rem; }
+.service-booking-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.service-booking label {
+  display: block;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.service-booking input,
+.service-booking select,
+.service-booking textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  margin: .4rem 0 0;
+  padding: .65rem .75rem;
+  border: 1px solid var(--service-border);
+  border-radius: .35rem;
+  background: var(--service-bg);
+  color: var(--service-text);
+  font: inherit;
+  font-weight: 400;
+}
+.service-booking textarea { resize: vertical; }
+.service-booking-wide { grid-column: 1 / -1; }
+.service-booking .service-booking-summary {
+  padding: .85rem 1rem;
+  border-radius: .35rem;
+  background: var(--service-soft);
+  color: var(--service-text);
+}
+.service-booking .service-booking-button {
+  display: inline-block;
+  margin: .5rem 0;
+  padding: .75rem 1.1rem;
+  border: 1px solid transparent;
+  border-radius: .35rem;
+  background: #047857;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+.service-booking .service-booking-button:hover { background: #065f46; }
+.service-booking [data-booking-draft] { margin-top: 1rem; }
+.service-booking .service-booking-note {
+  margin-bottom: 0;
+  color: var(--service-muted);
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+.service-booking-note a { color: var(--service-accent); }
+@media (max-width: 640px) {
+  .service-card-grid { grid-template-columns: minmax(0, 1fr); }
+  .service-card,
+  .service-booking { padding: 1.1rem; }
+  .service-booking-fields { grid-template-columns: minmax(0, 1fr); }
+}
