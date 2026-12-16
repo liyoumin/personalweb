@@ -2,9 +2,9 @@
 {{ $consult := eq (.Get "kind") "consultation" }}
 <section class="service-booking service-scheduler" aria-label="{{ if $consult }}{{ if $zh }}Zoom 留学咨询预约{{ else }}Zoom admissions consultation booking{{ end }}{{ else }}{{ if $zh }}Zoom 辅导课程预约{{ else }}Zoom tutoring booking{{ end }}{{ end }}">
   {{ if $zh }}
-  <p class="service-booking-intro" lang="zh">在 Zoom 日历中选择适合你的时段，每次预约 <strong>1 小时</strong>。{{ if $consult }}咨询费为 <strong>200 元人民币 / 次</strong>。{{ else }}辅导费用为 <strong>200–500 元人民币 / 小时</strong>，具体报价按课程确认。{{ end }}</p>
+  <p class="service-booking-intro" lang="zh">在 Zoom 日历中选择适合你的时段，每次预约 <strong>1 小时</strong>。{{ if $consult }}咨询费为 <strong>人民币 200 元或 30 美元</strong>，预约完成后自动跳转至 Wise 付款。{{ else }}辅导费用为 <strong>200–500 元人民币 / 小时</strong>，具体报价按课程确认。{{ end }}</p>
   {{ end }}
-  <p class="service-booking-intro" lang="en">Choose a convenient time in the Zoom calendar. Each booking is <strong>1 hour</strong>. {{ if $consult }}Consultations cost <strong>RMB 200 per session</strong>.{{ else }}Tutoring costs <strong>RMB 200–500 per hour</strong>, with the final rate agreed for your course.{{ end }}</p>
+  <p class="service-booking-intro" lang="en">Choose a convenient time in the Zoom calendar. Each booking is <strong>1 hour</strong>. {{ if $consult }}Consultations cost <strong>RMB 200 or USD 30</strong>. Zoom redirects you to Wise after booking.{{ else }}Tutoring costs <strong>RMB 200–500 per hour</strong>, with the final rate agreed for your course.{{ end }}</p>
   <a class="service-booking-button" href="https://scheduler.zoom.us/youmin-li/youmin-services" target="_blank" rel="noopener noreferrer">{{ if $zh }}打开 Zoom 预约日历 | Book a Zoom session{{ else }}Choose a time & book on Zoom{{ end }}</a>
   {{ if $zh }}
   <p class="service-booking-note" lang="zh">时区以日历页面显示为准；需要北京时间时，请选择中国时间（UTC+8）。填写你的邮箱并完成预约后，Zoom 会自动发送确认邮件和本次会议的专属链接。</p>
