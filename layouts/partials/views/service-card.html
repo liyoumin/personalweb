@@ -2,10 +2,13 @@
 <article class="service-card">
   <p class="service-card-label">{{ $item.Params.service_label }}</p>
   <h3><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h3>
+  {{ with $item.Params.service_highlight }}<p class="service-card-highlight">{{ . }}</p>{{ end }}
   <p class="service-card-summary">{{ $item.Params.summary | plainify }}</p>
+  {{ with $item.Params.service_policy }}<p class="service-card-policy">{{ . }}</p>{{ end }}
   <div class="service-card-details">
     <p>{{ $item.Params.service_price }}</p>
     <p>{{ $item.Params.service_language }}</p>
   </div>
   <a class="service-card-link" href="{{ $item.RelPermalink }}">{{ $item.Params.service_cta }}</a>
+  <p class="service-card-payments"><a href="https://wise.com/pay/me/youminl4" target="_blank" rel="noopener noreferrer">Pay with Wise</a> · <a href="{{ $item.RelPermalink }}#payments">{{ if eq $item.Params.service_language "English" }}Payment QR codes{{ else }}收款二维码 · Payment QR codes{{ end }}</a></p>
 </article>
