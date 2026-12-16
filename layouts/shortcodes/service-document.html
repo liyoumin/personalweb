@@ -1,0 +1,8 @@
+{{ $base := printf "uploads/%s" (.Get "file") }}
+{{ $image := printf "%s.%s" $base (default "png" (.Get "format")) }}
+<figure class="service-document">
+  <a href="{{ printf "%s.pdf" $base | relURL }}" target="_blank" rel="noopener">
+    <img src="{{ $image | relURL }}" alt="{{ .Get "label" }}" loading="lazy" decoding="async" style="display:block;width:100%;max-height:28rem;object-fit:contain;background:white;border-radius:.5rem">
+    <span>{{ .Get "label" }} · PDF ↗</span>
+  </a>
+</figure>
