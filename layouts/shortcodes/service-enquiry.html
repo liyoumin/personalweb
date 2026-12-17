@@ -24,7 +24,7 @@
       <input id="{{ $id }}-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com">
     </label>
     <label class="service-booking-wide" for="{{ $id }}-message">{{ if $zh }}问题与需求 | Questions & needs{{ else }}Questions & needs{{ end }}
-      <textarea id="{{ $id }}-message" name="message" rows="4" minlength="10" maxlength="5000" required placeholder="{{ if $zh }}请说明目标、时间与预算。 | Tell me your goals, timeline and budget.{{ else }}Tell me your goals, timeline and budget.{{ end }}"></textarea>
+      <textarea id="{{ $id }}-message" name="message" rows="4" minlength="10" maxlength="5000" required placeholder="{{ if $zh }}请说明目标与时间。 | Tell me your goals, timeline and budget.{{ else }}Tell me your goals, timeline and budget.{{ end }}"></textarea>
     </label>
   </div>
   <input type="hidden" name="_subject" value="Website service enquiry">
