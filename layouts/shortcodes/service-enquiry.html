@@ -46,7 +46,7 @@
   <input type="hidden" name="_next" value="{{ .Page.Permalink }}#consultation">
   <input type="hidden" name="_url" value="{{ .Page.Permalink }}">
   <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-  {{ if $tencent }}<p class="service-booking-note">会议咨询：200RMB or 30 USD/h。请选择会议并填写时间，我将邮件确认时间并发送会议链接。<br>Online Meeting consultations: RMB 200 or USD 30 per hours. Choose Oline Meeting and your preferred time; I will confirm the appointment and send its meeting link by email.</p>{{ end }}
+  {{ if $tencent }}<p class="service-booking-note">线上会议咨询：请选择会议并填写时间，我将邮件确认时间并发送会议链接。<br>Online Meeting consultations: Choose Oline Meeting and your preferred time; I will confirm the appointment and send its meeting link by email.</p>{{ end }}
   <button class="service-booking-button" type="submit">{{ if $zh }}发送咨询 | Send enquiry{{ else }}Send enquiry{{ end }}</button>
   <p id="{{ $id }}-status" data-enquiry-status role="status" aria-live="polite"></p>
   <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>{{ if $zh }}通过邮件应用发送 | Send using your email app{{ else }}Send using your email app{{ end }}</a>
