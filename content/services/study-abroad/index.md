@@ -47,7 +47,7 @@ Drawing on my **Erasmus Mundus scholarship and funded doctoral study in the Unit
 
 ## 你可以获得的支持 | How I can help
 
-- **申请规划 | Applications**：选校、奖学金检索、时间安排、个人陈述、CV、研究计划、联系导师及面试准备。 Program selection, funding searches, application planning, personal statements, CVs, research proposals, faculty outreach, and interview preparation.
+- **申请规划 | Applications**：选校、奖学金匹配、个人陈述、CV、研究计划、联系导师及面试准备。 Program selection, funding matching, application, personal statements, CVs, research proposals, faculty outreach, and interview preparation.
 - **目的地与资助 | Destinations & funding**：美国、英国、加拿大、澳大利亚、新西兰及欧洲；Erasmus Mundus 联合硕士奖学金，以及德国、法国、卢森堡、意大利、西班牙、芬兰、比利时、荷兰、丹麦、瑞典和挪威的奖学金、学费减免及低成本路径。 Explore the US, UK, Canada, Australia, New Zealand, Erasmus Mundus scholarships, and tuition waivers and funding options in Germany, France, Luxembourg, Italy, Spain, Finland, Belgium, the Netherlands, Denmark, Sweden, and Norway. Fees and eligibility depend on the institution, program, intake, and applicant status.
 - **专业方向 | Subject areas**：经济学、商科、农业经济、环境科学、GIS / 遥感、人工智能。 Economics, Business, Agricultural Economics, Environmental Sciences, GIS / Remote Sensing, and AI.
 - **录取后安家 | After admission**：签证材料准备、校外住房与租房检索，以及符合条件时的国际驾驶许可申请指引。 Visa application preparation, off-campus housing searches, room rentals, and international driving permit guidance where eligible; issuance remains with the relevant authorities.
