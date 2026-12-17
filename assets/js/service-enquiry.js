@@ -1,47 +1,89 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const form = document.querySelector('[data-service-enquiry]');
-  if (!form) return;
-  const subject = form.elements.namedItem('_subject');
-  const service = form.elements.namedItem('service');
-  const status = form.querySelector('[data-enquiry-status]');
-  const fallback = form.querySelector('[data-enquiry-fallback]');
-  const button = form.querySelector('button[type="submit"]');
-  service.addEventListener('change', () => {
-    subject.value = `Services enquiry: ${service.value}`;
-  });
-  form.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    if (button.disabled || !form.reportValidity()) return;
-    const data = Object.fromEntries(new FormData(form));
-    if (data._honey) return;
-    subject.value = `Services enquiry: ${data.service}`;
-    data._subject = subject.value;
-    const body = `Email: ${data.email}\nService: ${data.service}\n\n${data.message}`;
-    fallback.href = `mailto:liyoumin@ufl.edu?subject=${encodeURIComponent(subject.value)}&body=${encodeURIComponent(body)}`;
-    fallback.hidden = true;
-    button.disabled = true;
-    status.textContent = '发送中… | Sending…';
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 20000);
-    try {
-      const response = await fetch('https://formsubmit.co/ajax/liyoumin@ufl.edu', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(data),
-        signal: controller.signal,
-      });
-      const result = await response.json();
-      if (!response.ok || ![true, 'true'].includes(result.success) || /activat|verif|confirm.*email/i.test(result.message || '')) {
-        throw new Error('Delivery not confirmed');
+(() => {
+  "use strict";
+
+  function initialize() {
+    document.querySelectorAll("[data-service-enquiry]").forEach((form) => {
+      if (form.dataset.enquiryReady) return;
+      form.dataset.enquiryReady = "true";
+      const language = form.dataset.language;
+      const text = (zh, en) => language === "zh" ? zh : language === "en" ? en : `${zh} | ${en}`;
+      const subject = form.elements.namedItem("_subject");
+      const service = form.elements.namedItem("service");
+      const email = form.elements.namedItem("email");
+      const message = form.elements.namedItem("message");
+      const status = form.querySelector("[data-enquiry-status]");
+      const fallback = form.querySelector("[data-enquiry-fallback]");
+      const button = form.querySelector('button[type="submit"]');
+
+      function updateDraft() {
+        subject.value = `${text("服务咨询", "Services enquiry")}: ${service.value}`;
+        const body = `Email: ${email.value.trim()}\nService: ${service.value}\n\n${message.value.trim()}`;
+        fallback.href = `mailto:liyoumin@ufl.edu?subject=${encodeURIComponent(subject.value)}&body=${encodeURIComponent(body)}`;
       }
-      status.textContent = '咨询已提交。你也可以在下方预约通话。 | Enquiry submitted. You can also book a call below.';
-      form.reset();
-    } catch {
-      status.textContent = '暂时无法确认发送，请使用下方邮件链接发送咨询。 | Delivery could not be confirmed. Please use the email link below.';
-      fallback.hidden = false;
-    } finally {
-      clearTimeout(timeout);
-      button.disabled = false;
-    }
-  });
-});
+
+      function edited() {
+        message.setCustomValidity("");
+        if (!button.disabled) {
+          status.textContent = "";
+          fallback.hidden = true;
+        }
+        updateDraft();
+      }
+
+      form.addEventListener("input", edited);
+      form.addEventListener("change", edited);
+      updateDraft();
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (button.disabled) return;
+        email.value = email.value.trim();
+        message.value = message.value.trim();
+        message.setCustomValidity(message.value.length < 10
+          ? text("请简要说明你的问题与需求（至少10个字符）。", "Please describe your questions and needs in at least 10 characters.")
+          : "");
+        if (!form.reportValidity()) return;
+        const data = Object.fromEntries(new FormData(form));
+        if (data._honey) return;
+        updateDraft();
+        data._subject = subject.value;
+        fallback.hidden = true;
+        button.disabled = true;
+        form.setAttribute("aria-busy", "true");
+        status.textContent = text("正在提交咨询…", "Submitting your enquiry…");
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 20000);
+        try {
+          const response = await fetch("https://formsubmit.co/ajax/liyoumin@ufl.edu", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(data),
+            signal: controller.signal,
+          });
+          const result = await response.json();
+          if (!response.ok || ![true, "true"].includes(result.success)
+            || /activat|verif|confirm.*email/i.test(result.message || "")) {
+            throw new Error("Submission was not confirmed");
+          }
+          status.textContent = text("咨询已提交，感谢你的联系。", "Enquiry submitted. Thank you.");
+          if (service.value === data.service && email.value === data.email && message.value === data.message) {
+            form.reset();
+          }
+          updateDraft();
+        } catch {
+          status.textContent = text("暂时无法确认咨询是否提交成功，请使用下方邮件链接发送。", "Submission could not be confirmed. Please send your enquiry using the email link below.");
+          fallback.hidden = false;
+        } finally {
+          clearTimeout(timeout);
+          button.disabled = false;
+          form.removeAttribute("aria-busy");
+        }
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initialize, { once: true });
+  } else {
+    initialize();
+  }
+})();
