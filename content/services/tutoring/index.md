@@ -9,7 +9,7 @@ service_price: ¥200–500 / 小时
 service_language: 中文 / English
 service_cta: 了解课程与预约
 service_highlight: 高中数学教师资格 · 全国大学生数学竞赛获奖 | Mathematics teaching qualification · National College CMC prize
-service_policy: 高考未达约定目标全退；数学竞赛未达约定奖项退70%（按协议） | Target-based refunds under agreed terms.
+service_policy: 高考未达985分数线全退；数学竞赛未达约定奖项退70%（按协议） | Target-based refunds under agreed terms.
 tags:
   - English Exams
   - Mathematics
@@ -18,12 +18,10 @@ tags:
 
 为你的目标安排合适的节奏：从薄弱知识点到考试冲刺，提供专业、耐心、预算友好的个性化辅导。线上或线下均可协商。
 
-Personal, patient tutoring built around your starting point, goals, and budget. Choose online lessons or an agreed in-person arrangement.
-
 ## 个人背景与教学优势
 
 - **英语考试成绩**：GRE **332**，TOEFL **104**。
-- **学术背景**：985 高校本科；获欧盟 **Erasmus Mundus 奖学金**攻读硕士；在美国攻读全额资助博士，曾获 Purdue、UF、VT、CSU 的博士录取。
+- **学术背景**：985 高校本科；韩国全球奖学金; 获欧盟 **Erasmus Mundus 奖学金**攻读硕士；美国全额资助博士，曾获 Purdue、UF、VT、CSU 的全奖博士录取。
 - **国际学习与生活经历**：美国、英国、韩国首尔、比利时和德国；海外学习以英语进行。
 - **数学竞赛经历**：全国大学生数学竞赛（CMC）获奖经历，详见 [获奖记录]({{< relref "/experience" >}}#awards)。
 - **教师资质**：高级中学数学教师资格笔试考试全部通过。
@@ -44,7 +42,7 @@ Personal, patient tutoring built around your starting point, goals, and budget. 
 
 **200–500 元人民币 / 小时**，根据科目难度、课程内容及一对一或班型确定，开始辅导前确认报价。
 
-- **高考理科辅导**：按约定完成辅导计划后，若成绩未达到双方事先明确的 **985 高校目标录取分数线，全额退还对应辅导学费**。
+- **高考理科辅导**：按约定完成辅导计划后，若成绩未达到双方事先明确的 **985 录取分数线，全额退还对应辅导学费**。
 - **本科及高中数学竞赛**：按约定完成辅导并参加约定赛事，若未获得 **省级三等奖及以上，退还对应辅导学费的 70%**。
 
 报名前书面确认适用课程、考试或赛事、地区与年份、目标分数线、学习计划及退款范围。
