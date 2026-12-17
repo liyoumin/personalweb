@@ -32,4 +32,12 @@ Your quote reflects the itinerary and group size. Transport, admissions, equipme
 
 [Plan your Beijing visit]({{< relref "/services/" >}}#contact). Share your dates, group size, interests, and any fitness or accessibility needs.
 
+## Enquire about your visit
+
+{{< service-enquiry lang="en" service="beijing-tour" >}}
+
+## Schedule a consultation
+
+{{< service-booking lang="en" kind="consultation" >}}
+
 {{< service-payment lang="en" >}}
