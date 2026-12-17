@@ -10,12 +10,11 @@
     {{ $generated := index ($.Page.Site.Data.service_media | default dict) $offer.file }}
     {{ $available := or $generated (and (fileExists (printf "static/uploads/%s.png" $offer.file)) (fileExists (printf "static/uploads/%s.pdf" $offer.file))) }}
     <figure class="service-gallery-slide" data-gallery-slide>
-      {{ if $available }}
+{{ if $available }}
       <a href="{{ printf "uploads/%s.pdf" $offer.file | relURL }}" target="_blank" rel="noopener">
-        <img src="{{ printf "uploads/%s.png" $offer.file | 
+        <img src="{{ printf "uploads/%s.png" $offer.file | relURL }}" alt="{{ $offer.title }}">
       </a>
-      {{ end }}
-    <figcaption><strong>{{ $offer.title }}</strong><br>{{ $offer.caption }}</figcaption>
     {{ end }}
-  </div>
-</section>
+    <figcaption><strong>{{ $offer.title }}</strong><br>{{ $offer.caption }}</figcaption>
+  </figure>
+  {{ end }}
