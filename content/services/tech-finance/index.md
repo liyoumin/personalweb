@@ -9,7 +9,7 @@ service_price: 项目报价 · Quote on request
 service_language: 中文 / English
 service_cta: 查看项目与服务 | Explore projects & services
 service_highlight: 美国无人机执飞资质 · 会计初级资格 · 外贸证书 | Drone, accounting & trade qualifications
-service_policy: 启动前确认范围、里程碑与退款条款 | Scope, milestones, and refund terms agreed before work starts.
+service_policy: 启动前确认服务合同与退款条款 | Scope, milestones, and refund terms agreed before work starts.
 tags:
   - R & Python
   - Accounting & Tax
@@ -40,7 +40,7 @@ I build and maintain business and academic websites, create maps with ArcGIS and
 
 **English**: Data cleaning and processing, econometric modeling, spatial analysis, machine learning, and hands-on training in **R and Python**, with support tailored to your project and experience level.
 
-## 学术论文润色与发表指导 | Academic editing
+## 学术论文润色、选刊与发表 | Academic editing
 
 **中文**：英文学术论文与研究报告的语言润色、结构与逻辑优化、审稿意见回复修改，以及 SCI / SSCI 期刊投稿流程支持。
 
