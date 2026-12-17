@@ -41,7 +41,7 @@ sections:
                 <option>英语与数学辅导 | English & mathematics tutoring</option>
                 <option>硕博申请 | Graduate admissions</option>
                 <option>Beijing tours hiking guider </option>
-                <option>农业科技与专业咨询 | AgTech & professional consulting</option>
+                <option>智慧农业科技与学术服务咨询 |AI-based AgTech & professional academic consulting</option>
                 <option>其他咨询 | Other enquiry</option>
               </select>
             </label>
