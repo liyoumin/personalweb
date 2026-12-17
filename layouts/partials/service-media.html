@@ -1,0 +1,11 @@
+{{- range .Site.Data.service_media -}}
+  {{- range .assets -}}
+    {{- $content := delimit .chunks "" | base64Decode -}}
+    {{- $resource := resources.FromString .path $content -}}
+    {{- $published := $resource.RelPermalink -}}
+    {{- range .aliases -}}
+      {{- $alias := resources.FromString . $content -}}
+      {{- $publishedAlias := $alias.RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
