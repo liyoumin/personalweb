@@ -13,7 +13,7 @@ sections:
   - block: markdown
     id: services-introduction
     content:
-      title: services I can provide for you
+      title: Services I can provide for you
       subtitle: 专业服务 · 个性定制 | Professional services, tailored to you
       text: |-
         <div class="service-hero">
