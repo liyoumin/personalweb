@@ -5,11 +5,24 @@ date: 2026-12-16
 type: docs
 weight: 20
 service_label: 留学申请 · Graduate admissions
-service_price: ¥200 咨询 / consultation · ¥500–6,000 申请套餐 / packages
+service_price: RMB 200 / USD 30 咨询 · ¥500–6,000 申请套餐 / packages
 service_language: 中文 / English
 service_highlight: Erasmus Mundus 奖学金 · 美国全额资助博士经历 | Scholarship and funded PhD experience
 service_policy: "获博士录取但未获约定资助，退80%约定申请服务费 | PhD offer without agreed funding: 80% service-fee refund"
 service_cta: 了解申请与保障 | Explore support & terms
+offer_gallery:
+  - file: purdue-offer
+    title: 普渡大学博士资助录取 | Purdue funded PhD offer
+    caption: "2024 年录取：年薪 $30,000、学费减免 $35,650、保险补贴 $1,755.83，首年资助总价值约 $67,405.83。 | 2024 offer: $30,000 salary, $35,650 tuition remission and $1,755.83 insurance contribution; approximately $67,405.83 in first-year support."
+  - file: uf-assistantship
+    title: 佛罗里达大学助研资助 | UF assistantship
+    caption: "年津贴（含暑期）$29,446.15、学费约 $19,500，另有医疗保险。 | Annual stipend including summer: $29,446.15, approximately $19,500 tuition and health insurance."
+  - file: uf-grinter
+    title: 佛罗里达大学 Grinter 奖学金 | UF Grinter Fellowship
+    caption: "$2,125，分 2024 年秋季及 2025 年春季发放。 | $2,125, split between fall 2024 and spring 2025."
+  - file: uf-scholarship
+    title: 佛罗里达大学 Harold B. Clark 奖项 | UF Harold B. Clark Award
+    caption: "2026–27 学年奖项：$2,500。 | $2,500 award for the 2026–27 academic year."
 tags:
   - PhD Applications
   - Master's Applications
@@ -24,6 +37,14 @@ Drawing on my **Erasmus Mundus scholarship and funded doctoral study in the Unit
 
 [查看获奖记录 | View awards]({{< relref "/experience" >}}#awards)
 
+## 我的录取与资助经历 | My offer and scholarship
+
+相册保留录取、津贴与奖学金金额，已遮盖生日、院系及私人信息。The gallery keeps the offer and funding amounts visible while redacting birthdays, departments and private details.
+
+{{< service-offers >}}
+
+[查看完整获奖记录 | View all awards]({{< relref "/experience" >}}#awards)
+
 ## 你可以获得的支持 | How I can help
 
 - **申请规划 | Applications**：选校、奖学金检索、时间安排、个人陈述、CV、研究计划、联系导师及面试准备。 Program selection, funding searches, application planning, personal statements, CVs, research proposals, faculty outreach, and interview preparation.
@@ -33,7 +54,7 @@ Drawing on my **Erasmus Mundus scholarship and funded doctoral study in the Unit
 
 ## 费用与服务承诺 | Pricing & commitments
 
-- **一对一咨询：200 元 / 次；申请套餐：500–6,000 元。** 根据学位、申请数量及服务范围确认报价。 **Consultation: 200 RMB per session; application packages: 500–6,000 RMB**, tailored to degree level, program count, and scope.
+- **一对一咨询：人民币 200 元或 30 美元；申请套餐：人民币 500–6,000 元。** 套餐按学位、申请数量及服务范围报价。 **Consultation: RMB 200 or USD 30. Application packages: RMB 500–6,000**, depending on degree, program count and scope.
 - **全奖博士申请**：获得录取但未获得约定资助时，**退还约定申请服务费的 80%**。 **Funded PhD applications**: an offer without the agreed funding support qualifies for an **80% refund of the agreed application service fee**.
 - **硕士申请**：按书面套餐条款，**保障 QS 或 THE 前 200 高校录取**；以 **50% 及以上录取项目提供奖学金或资助**为目标。 **Master's applications**: **guaranteed admission to a QS or THE top-200 university** under the written package terms, with a funding target of **50% or more of admitted programs offering scholarships or funding**.
 
@@ -47,12 +68,12 @@ Before work begins, we agree in writing on the target list, ranking edition, sco
 
 [邮件预约 | Request a consultation](mailto:liyoumin@ufl.edu?subject=Graduate%20admissions%20consultation) · [联系我 | Contact]({{< relref "/services/" >}}#contact)
 
+## 服务咨询 | Send an enquiry
+
+{{< service-enquiry lang="zh" service="study-abroad" >}}
+
 ## 预约咨询 | Schedule a consultation
 
-通过下方 Zoom 日历预约 **1 小时留学咨询，200 元 / 次**。请核对所显示的时区；如需北京时间，选择中国时间（UTC+8）。完成预约后，Zoom 会自动发送确认邮件和本次会议的专属链接；预约后可通过 Wise 支付约定金额。
-
-Book a **1-hour admissions consultation for 200 RMB** in the Zoom calendar below. Check the displayed time zone and select China time (UTC+8) for Beijing if needed. Zoom automatically emails your booking confirmation and a unique meeting link. After booking, pay the agreed amount through Wise.
-
-{{< service-booking lang="en" kind="consultation" >}}
+{{< service-booking lang="zh" kind="consultation" >}}
 
 {{< service-payment lang="zh" >}}
