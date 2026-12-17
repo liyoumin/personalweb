@@ -13,7 +13,8 @@
 {{ range $options }}
   {{ if or (eq $requested .key) (eq $requested .en) (eq $requested .zh) }}{{ $selected = .key }}{{ end }}
 {{ end }}
-<form class="service-enquiry service-booking" data-service-enquiry data-language="{{ if $zh }}zh{{ else }}en{{ end }}" action="https://formsubmit.co/liyoumin@ufl.edu" method="POST" aria-label="{{ if $zh }}服务咨询{{ else }}Service enquiry{{ end }}">
+{{ $tencent := in (slice "tutoring" "study-abroad" "tech-finance") $selected }}
+<form {{ if $tencent }}id="consultation-enquiry" {{ end }}class="service-enquiry service-booking" data-service-enquiry data-language="{{ if $zh }}zh{{ else }}en{{ end }}" action="https://formsubmit.co/liyoumin@ufl.edu" method="POST" aria-label="{{ if $zh }}服务咨询{{ else }}Service enquiry{{ end }}">
   <div class="service-booking-fields">
     <label for="{{ $id }}-service">{{ if $zh }}咨询项目 | Service{{ else }}Service{{ end }}
       <select id="{{ $id }}-service" name="service" required>
@@ -23,6 +24,19 @@
     <label for="{{ $id }}-email">{{ if $zh }}你的邮箱 | Your email{{ else }}Your email{{ end }}
       <input id="{{ $id }}-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com">
     </label>
+    {{ if $tencent }}
+    <label for="{{ $id }}-platform">会议方式 | Meeting platform
+      <select id="{{ $id }}-platform" name="meeting_platform">
+        <option value="Email only">仅邮件咨询 | Email enquiry only</option>
+        <option value="Zoom">Zoom</option>
+        <option value="Tencent Meeting">腾讯会议 | Tencent Meeting</option>
+      </select>
+    </label>
+    <label for="{{ $id }}-time">意向时间（北京时间 UTC+8） | Preferred time (China UTC+8)
+      <input id="{{ $id }}-time" name="preferred_time" type="datetime-local">
+    </label>
+    <input type="hidden" name="meeting_timezone" value="Asia/Shanghai (UTC+8)">
+    {{ end }}
     <label class="service-booking-wide" for="{{ $id }}-message">{{ if $zh }}问题与需求 | Questions & needs{{ else }}Questions & needs{{ end }}
       <textarea id="{{ $id }}-message" name="message" rows="4" minlength="10" maxlength="5000" required placeholder="{{ if $zh }}请说明目标与时间。 | Tell me your goals, timeline and budget.{{ else }}Tell me your goals, timeline and budget.{{ end }}"></textarea>
     </label>
@@ -32,6 +46,7 @@
   <input type="hidden" name="_next" value="{{ .Page.Permalink }}#consultation">
   <input type="hidden" name="_url" value="{{ .Page.Permalink }}">
   <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  {{ if $tencent }}<p class="service-booking-note">腾讯会议咨询：1 小时，人民币 200 元或 30 美元。请选择腾讯会议并填写北京时间，我将邮件确认时间并发送会议链接。<br>Tencent Meeting consultations: 1 hour, RMB 200 or USD 30. Choose Tencent Meeting and your preferred China time; I will confirm the appointment and send its meeting link by email.</p>{{ end }}
   <button class="service-booking-button" type="submit">{{ if $zh }}发送咨询 | Send enquiry{{ else }}Send enquiry{{ end }}</button>
   <p id="{{ $id }}-status" data-enquiry-status role="status" aria-live="polite"></p>
   <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>{{ if $zh }}通过邮件应用发送 | Send using your email app{{ else }}Send using your email app{{ end }}</a>
