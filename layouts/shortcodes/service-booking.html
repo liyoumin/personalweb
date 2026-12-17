@@ -1,4 +1,6 @@
 {{ $zh := eq (.Get "lang") "zh" }}
+{{ $tencent := false }}
+{{ with .Page.File }}{{ $tencent = in (slice "tutoring" "study-abroad" "tech-finance") (path.Base .Dir) }}{{ end }}
 {{ $consult := eq (.Get "kind") "consultation" }}
 {{ $title := .Get "title" | default (cond $consult (cond $zh "专业咨询预约" "Professional consultation booking") (cond $zh "辅导课程预约" "Tutoring booking")) }}
 {{ $id := printf "service-booking-%d" .Ordinal }}
@@ -9,6 +11,9 @@
   {{ end }}
   <p class="service-booking-intro" lang="en">Choose a convenient time in the Zoom calendar. Each booking is <strong>1 hour</strong>. {{ if $consult }}Consultations cost <strong>RMB 200 or USD 30</strong>. Zoom redirects you to Wise after booking.{{ else }}Tutoring costs <strong>RMB 200–500 per hour</strong>, with the final rate agreed for your course.{{ end }}</p>
   <a class="service-booking-button" href="https://scheduler.zoom.us/youmin-li/youmin-services" target="_blank" rel="noopener noreferrer">{{ if $consult }}{{ if $zh }}预约 1 小时专业咨询 | Book a consultation{{ else }}Book a 1-hour professional consultation{{ end }}{{ else }}{{ if $zh }}打开 Zoom 课程日历 | Book a tutoring session{{ else }}Choose a tutoring time on Zoom{{ end }}{{ end }}</a>
+  {{ if $tencent }}
+  <p class="service-booking-note"><a href="#consultation-enquiry">申请腾讯会议咨询 | Request a Tencent Meeting consultation</a> · 1 小时 / 1 hour · 人民币 200 元 / USD 30。请在上方表单选择腾讯会议并填写北京时间；确认时间与会议链接将由我通过邮件发送。<br>Select Tencent Meeting in the form above and enter your preferred China time. I will confirm the appointment and send the meeting link by email.</p>
+  {{ end }}
   {{ if $zh }}
   <p class="service-booking-note" lang="zh">时区以日历页面显示为准；请选择您的时区（UTC）。填写你的邮箱并完成预约后，Zoom 会自动发送确认邮件和本次会议的专属链接。</p>
   {{ end }}
