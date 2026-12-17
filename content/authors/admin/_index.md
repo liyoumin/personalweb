@@ -151,7 +151,7 @@ languages:
 Awards:
   - title: "Harold B. Clark Award"
     url: "https://giving.uff.ufl.edu/giving-opportunities/016633-harold-b-clark-award/"
-    certificate_url: "https://github.com/liyoumin/personalweb/blob/main/assets/media/Li%2CY_HB%20Clark%20Scholarship%20Notification.pdf"
+    certificate_url: "https://liyoumin.github.io/personalweb/uploads/uf-scholarship.pdf"
     date: "2026-09-01"
     awarder: "University of Florida"
     icon: "graduation-cap"
@@ -178,7 +178,7 @@ Awards:
 
   - title: "Grinter Fellowship"
     url: "https://grad.ufl.edu/gss/funding/grinter/"
-    certificate_url: "https://grad.ufl.edu/gss/funding/grinter/"
+    certificate_url: "https://liyoumin.github.io/personalweb/uploads/uf-grinter.pdf"
     date: "2024-03-01"
     awarder: "University of Florida"
     icon: "university"
