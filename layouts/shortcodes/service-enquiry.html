@@ -3,8 +3,8 @@
 {{ $options := slice
   (dict "key" "tutoring" "en" "English & mathematics tutoring" "zh" "英语与数学辅导")
   (dict "key" "study-abroad" "en" "Graduate admissions" "zh" "硕博申请")
-  (dict "key" "beijing-tour" "en" "Beijing private tours" "zh" "北京私享旅行")
-  (dict "key" "tech-finance" "en" "Agricultural technology & professional services" "zh" "农业科技与专业咨询")
+  (dict "key" "beijing-tour" "en" "Tours and hiking guider" )
+  (dict "key" "tech-finance" "en" "Agricultural technology & professional services" "zh" "农业科技与财税专业咨询")
   (dict "key" "other" "en" "Other enquiry" "zh" "其他咨询")
 }}
 {{ $selected := "other" }}
@@ -32,7 +32,7 @@
         <option value="Tencent Meeting">腾讯会议 | Tencent Meeting</option>
       </select>
     </label>
-    <label for="{{ $id }}-time">意向时间（北京时间 UTC+8） | Preferred time (China UTC+8)
+    <label for="{{ $id }}-time">意向时间 | Preferred time (UTC)
       <input id="{{ $id }}-time" name="preferred_time" type="datetime-local">
     </label>
     <input type="hidden" name="meeting_timezone" value="Asia/Shanghai (UTC+8)">
@@ -46,7 +46,7 @@
   <input type="hidden" name="_next" value="{{ .Page.Permalink }}#consultation">
   <input type="hidden" name="_url" value="{{ .Page.Permalink }}">
   <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-  {{ if $tencent }}<p class="service-booking-note">腾讯会议咨询：1 小时，人民币 200 元或 30 美元。请选择腾讯会议并填写北京时间，我将邮件确认时间并发送会议链接。<br>Tencent Meeting consultations: 1 hour, RMB 200 or USD 30. Choose Tencent Meeting and your preferred China time; I will confirm the appointment and send its meeting link by email.</p>{{ end }}
+  {{ if $tencent }}<p class="service-booking-note">会议咨询：200RMB or 30 USD/h。请选择会议并填写时间，我将邮件确认时间并发送会议链接。<br>Online Meeting consultations: RMB 200 or USD 30 per hours. Choose Oline Meeting and your preferred time; I will confirm the appointment and send its meeting link by email.</p>{{ end }}
   <button class="service-booking-button" type="submit">{{ if $zh }}发送咨询 | Send enquiry{{ else }}Send enquiry{{ end }}</button>
   <p id="{{ $id }}-status" data-enquiry-status role="status" aria-live="polite"></p>
   <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>{{ if $zh }}通过邮件应用发送 | Send using your email app{{ else }}Send using your email app{{ end }}</a>
