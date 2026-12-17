@@ -15,7 +15,7 @@
         <img src="{{ printf "uploads/%s.png" $offer.file | 
       </a>
       {{ end }}
-      <figcaption><strong>{{ $offer.title }}</strong><br>{{ $offer.caption }}{{ if $available }}<br><a href="{{ printf "uploads/%s.pdf" $offer.file | 
+    <figcaption><strong>{{ $offer.title }}</strong><br>{{ $offer.caption }}</figcaption>
     {{ end }}
   </div>
 </section>
