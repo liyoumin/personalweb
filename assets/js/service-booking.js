@@ -45,7 +45,7 @@
           ? `美国东部时间：${range}。${hours} 小时预计 ¥${hours * 200}–${hours * 500}；具体报价与时段待邮件确认。`
           : `US Eastern: ${range}. Estimated ${hours}-hour fee: RMB ${hours * 200}–${hours * 500}; final price and time confirmed by email.`;
       } else {
-        summary.textContent = zh ? "请选择未来的日期与时段。费用为 ¥200–500 / 小时。" : "Choose a future date and time. Tutoring costs RMB 200–500 per hour.";
+        summary.textContent = zh ? "请选择未来的日期与时段。费用为 ¥200–500 / 小时。" : "Choose a future date and time in your time zone.";
       }
       draft.hidden = true;
       emailLink.removeAttribute("href");
