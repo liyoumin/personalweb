@@ -26,7 +26,7 @@ Professional, personalized support for agricultural technology, research, and bu
 
 - **智慧农业 | Smart agriculture**：智慧灌溉、传感器与物联网、农业空间数据分析，以及农业单片机和控制系统原型开发。 Smart irrigation, sensors and IoT, geospatial analysis, and agricultural embedded control prototypes.
 - **农业专利申请支持 | Agricultural patent application support**：技术方案梳理、技术交底材料与申请材料整理；授权结果以审查为准。 Organizing technical disclosures and application materials; grant decisions remain with the examining authority.
-- **农业无人机服务（FAA 美国远程飞行员资质） | Agricultural drone services**：持有 **FAA 远程飞行员证书**，提供农田航拍、作物监测与遥感数据分析。I hold an **FAA Remote Pilot Certificate** and offer field mapping, crop monitoring and aerial imagery analysis. Flight arrangements depend on location and operating requirements.
+- **农业无人机服务 | Agricultural drone services**：持有 **美国 FAA 远程无人机认证**，提供农田航拍、作物监测与遥感数据分析。I hold an **FAA Remote Pilot Certificate** and offer field mapping, crop monitoring and aerial imagery analysis. Flight arrangements depend on location and operating requirements.
 
 [查看我的智慧灌溉项目 | Explore my smart irrigation project]({{< relref "/project/scikit/" >}}) · [查看代码 | View the code](https://github.com/liyoumin/Geospatial-AgEcon/tree/main/smart-irrigation)
 
