@@ -55,8 +55,6 @@ tags:
 
 可先预约 **1 小时咨询（人民币 200 元或 30 美元）**，讨论科目、目标与学习计划。正式辅导课程为 **200–500 元人民币 / 小时**，按课程确认；可通过支付宝或 Wise 付款。
 
-Book a **1-hour consultation for RMB 200 or USD 30** to discuss your subjects, goals and learning plan. Tutoring lessons cost **RMB 200–500 per hour**, agreed for your course.
-
 {{< service-booking lang="zh" kind="consultation" >}}
 
 如需其他时长、连续课程或其他时区安排，请 [通过电话、微信或邮件联系我 | Contact me]({{< relref "/services/" >}}#contact)。
