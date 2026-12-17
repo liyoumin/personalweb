@@ -308,6 +308,17 @@
 .service-enquiry .service-enquiry-honey { display: none; }
 .service-enquiry button:disabled { cursor: wait; opacity: .6; }
 .service-enquiry [hidden] { display: none; }
+.service-offers { margin: 1.5rem 0 2rem; }
+.service-gallery-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: .75rem 0; }
+.service-gallery-controls button { border: 1px solid #94a3b8; border-radius: .35rem; min-width: 2.75rem; min-height: 2.75rem; font-size: 1.2rem; }
+.service-gallery-controls button:disabled { opacity: .35; cursor: default; }
+.service-gallery-controls button:focus-visible,
+.service-gallery-track:focus-visible { outline: 3px solid #10b981; outline-offset: 3px; }
+.service-gallery-track { display: flex; position: relative; gap: 1rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding-bottom: .75rem; }
+.service-gallery-slide { flex: 0 0 100%; min-width: 0; margin: 0 !important; scroll-snap-align: start; }
+.service-gallery-slide > a { display: block; }
+.service-gallery-slide img { display: block; width: 100%; height: auto; max-height: 42rem; object-fit: contain; background: white; margin: 0; }
+.service-gallery-slide figcaption { margin-top: .75rem; font-size: .9rem; line-height: 1.6; }
 @media (max-width: 640px) {
   .service-card-grid { grid-template-columns: minmax(0, 1fr); }
   .service-card,
