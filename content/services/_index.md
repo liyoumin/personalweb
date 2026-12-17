@@ -55,7 +55,7 @@ sections:
                 <option value="Tencent Meeting">腾讯会议 | Tencent Meeting</option>
               </select>
             </label>
-            <label for="enquiry-time">意向时间（北京时间 UTC+8） | Preferred time (China UTC+8)
+            <label for="enquiry-time">意向时间 | Preferred time (UTC)
               <input id="enquiry-time" name="preferred_time" type="datetime-local">
             </label>
             <input type="hidden" name="meeting_timezone" value="Asia/Shanghai (UTC+8)">
@@ -67,7 +67,7 @@ sections:
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_next" value="https://liyoumin.github.io/personalweb/services/#enquiry">
           <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <p class="service-booking-note">一对一咨询：1 小时，人民币 200 元或 30 美元。选择腾讯会议并填写意向时间，我将通过邮件确认时间并发送会议链接。<br>Consultations: 1 hour, RMB 200 or USD 30. Select Tencent Meeting and your preferred China time; I will confirm the appointment and send its meeting link by email. For Zoom, <a href="https://scheduler.zoom.us/youmin-li/youmin-services" target="_blank" rel="noopener noreferrer">book directly in the calendar</a>.</p>
+          <p class="service-booking-note">选择线上会议并填写意向时间，我将通过邮件确认时间并发送会议链接。<br>Consultations: 1 hour, RMB 200 or USD 30. Select online meeting and your preferred time; I will confirm the appointment and send its meeting link by email. For Zoom, <a href="https://scheduler.zoom.us/youmin-li/youmin-services" target="_blank" rel="noopener noreferrer">book directly in the calendar</a>.</p>
           <button class="service-booking-button" type="submit">发送咨询 | Send enquiry</button>
           <p data-enquiry-status role="status" aria-live="polite"></p>
           <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>通过邮件发送 | Send using your email app</a>
