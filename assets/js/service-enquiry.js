@@ -11,13 +11,20 @@
       const service = form.elements.namedItem("service");
       const email = form.elements.namedItem("email");
       const message = form.elements.namedItem("message");
+      const meetingPlatform = form.elements.namedItem("meeting_platform");
+      const preferredTime = form.elements.namedItem("preferred_time");
       const status = form.querySelector("[data-enquiry-status]");
       const fallback = form.querySelector("[data-enquiry-fallback]");
       const button = form.querySelector('button[type="submit"]');
 
       function updateDraft() {
-        subject.value = `${text("服务咨询", "Services enquiry")}: ${service.value}`;
-        const body = `Email: ${email.value.trim()}\nService: ${service.value}\n\n${message.value.trim()}`;
+        const platform = meetingPlatform?.value || "";
+        if (preferredTime) preferredTime.required = platform === "Tencent Meeting";
+        subject.value = `${text("服务咨询", "Services enquiry")}: ${service.value}${platform && platform !== "Email only" ? ` · ${platform}` : ""}`;
+        const meetingDetails = meetingPlatform
+          ? `\nMeeting platform: ${platform}\nPreferred time (China UTC+8): ${preferredTime?.value || "To be agreed"}`
+          : "";
+        const body = `Email: ${email.value.trim()}\nService: ${service.value}${meetingDetails}\n\n${message.value.trim()}`;
         fallback.href = `mailto:liyoumin@ufl.edu?subject=${encodeURIComponent(subject.value)}&body=${encodeURIComponent(body)}`;
       }
 
@@ -64,8 +71,12 @@
             || /activat|verif|confirm.*email/i.test(result.message || "")) {
             throw new Error("Submission was not confirmed");
           }
-          status.textContent = text("咨询已提交，感谢你的联系。", "Enquiry submitted. Thank you.");
-          if (service.value === data.service && email.value === data.email && message.value === data.message) {
+          status.textContent = data.meeting_platform === "Tencent Meeting"
+            ? text("腾讯会议预约申请已提交。我将通过邮件确认时间并发送会议链接。", "Tencent Meeting request submitted. I will confirm the time and send the meeting link by email.")
+            : text("咨询已提交，感谢你的联系。", "Enquiry submitted. Thank you.");
+          if (service.value === data.service && email.value === data.email && message.value === data.message
+            && (!meetingPlatform || meetingPlatform.value === data.meeting_platform)
+            && (!preferredTime || preferredTime.value === data.preferred_time)) {
             form.reset();
           }
           updateDraft();
