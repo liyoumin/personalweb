@@ -1,0 +1,40 @@
+{{ $zh := eq (.Get "lang") "zh" }}
+{{ $id := printf "service-enquiry-%d" .Ordinal }}
+{{ $options := slice
+  (dict "key" "tutoring" "en" "English & mathematics tutoring" "zh" "英语与数学辅导")
+  (dict "key" "study-abroad" "en" "Graduate admissions" "zh" "硕博申请")
+  (dict "key" "beijing-tour" "en" "Beijing private tours" "zh" "北京私享旅行")
+  (dict "key" "tech-finance" "en" "Agricultural technology & professional services" "zh" "农业科技与专业咨询")
+  (dict "key" "other" "en" "Other enquiry" "zh" "其他咨询")
+}}
+{{ $selected := "other" }}
+{{ with .Page.File }}{{ $selected = path.Base .Dir }}{{ end }}
+{{ $requested := .Get "service" | default "" }}
+{{ range $options }}
+  {{ if or (eq $requested .key) (eq $requested .en) (eq $requested .zh) }}{{ $selected = .key }}{{ end }}
+{{ end }}
+<form class="service-enquiry service-booking" data-service-enquiry data-language="{{ if $zh }}zh{{ else }}en{{ end }}" action="https://formsubmit.co/liyoumin@ufl.edu" method="POST" aria-label="{{ if $zh }}服务咨询{{ else }}Service enquiry{{ end }}">
+  <div class="service-booking-fields">
+    <label for="{{ $id }}-service">{{ if $zh }}咨询项目 | Service{{ else }}Service{{ end }}
+      <select id="{{ $id }}-service" name="service" required>
+        {{ range $options }}<option value="{{ .en }}"{{ if eq $selected .key }} selected{{ end }}>{{ if $zh }}{{ .zh }} | {{ end }}{{ .en }}</option>{{ end }}
+      </select>
+    </label>
+    <label for="{{ $id }}-email">{{ if $zh }}你的邮箱 | Your email{{ else }}Your email{{ end }}
+      <input id="{{ $id }}-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com">
+    </label>
+    <label class="service-booking-wide" for="{{ $id }}-message">{{ if $zh }}问题与需求 | Questions & needs{{ else }}Questions & needs{{ end }}
+      <textarea id="{{ $id }}-message" name="message" rows="4" minlength="10" maxlength="5000" required placeholder="{{ if $zh }}请说明目标、时间与预算。 | Tell me your goals, timeline and budget.{{ else }}Tell me your goals, timeline and budget.{{ end }}"></textarea>
+    </label>
+  </div>
+  <input type="hidden" name="_subject" value="Website service enquiry">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="{{ .Page.Permalink }}#consultation">
+  <input type="hidden" name="_url" value="{{ .Page.Permalink }}">
+  <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="service-booking-button" type="submit">{{ if $zh }}发送咨询 | Send enquiry{{ else }}Send enquiry{{ end }}</button>
+  <p class="service-booking-note">{{ if $zh }}咨询将发送至 liyoumin@ufl.edu。你也可以在下方预约一对一咨询。{{ else }}Your enquiry is emailed to liyoumin@ufl.edu. You can also book a consultation below.{{ end }}</p>
+  <p id="{{ $id }}-status" data-enquiry-status role="status" aria-live="polite"></p>
+  <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>{{ if $zh }}通过邮件应用发送 | Send using your email app{{ else }}Send using your email app{{ end }}</a>
+  <noscript><p>{{ if $zh }}如需直接通过邮件咨询，请联系{{ else }}For a direct email enquiry, contact{{ end }} <a href="mailto:liyoumin@ufl.edu">liyoumin@ufl.edu</a>.</p></noscript>
+</form>
