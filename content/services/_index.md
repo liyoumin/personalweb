@@ -55,7 +55,7 @@ sections:
                 <option value="Tencent Meeting">腾讯会议 | Tencent Meeting</option>
               </select>
             </label>
-            <label for="enquiry-time">意向时间 | Preferred time (UTC)
+            <label for="enquiry-time">意向时间 | Preferred time (UTC+8)
               <input id="enquiry-time" name="preferred_time" type="datetime-local">
             </label>
             <input type="hidden" name="meeting_timezone" value="Asia/Shanghai (UTC+8)">
