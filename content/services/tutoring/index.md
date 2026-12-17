@@ -1,5 +1,5 @@
 ---
-title: 英语与数学辅导 
+title: 英语与数学辅导
 summary: GRE、TOEFL、IELTS、四六级与大学数学、高考理科辅导，按基础与目标定制课程。
 date: 2026-12-16
 type: docs
@@ -7,7 +7,7 @@ weight: 10
 service_label: 学术辅导 · Tutoring
 service_price: ¥200–500 / 小时
 service_language: 中文 / English
-service_cta: 了解课程与预约 
+service_cta: 了解课程与预约
 service_highlight: 高中数学教师资格 · 全国大学生数学竞赛获奖 | Mathematics teaching qualification · National College CMC prize
 service_policy: 高考未达约定目标全退；数学竞赛未达约定奖项退70%（按协议） | Target-based refunds under agreed terms.
 tags:
@@ -49,11 +49,17 @@ Personal, patient tutoring built around your starting point, goals, and budget. 
 
 报名前书面确认适用课程、考试或赛事、地区与年份、目标分数线、学习计划及退款范围。
 
-## 按小时预约
+## 服务咨询 | Send an enquiry
 
-通过下方 Zoom 日历选择 **1 小时线上辅导时段**。请核对日历所显示的时区；如需北京时间，选择中国时间（UTC+8）。完成预约后，Zoom 将自动发送确认邮件及本次会议的专属链接。辅导费用为 **200–500 元 / 小时**，按课程确认具体报价；预约后可通过支付宝或Wise支付约定金额。
+{{< service-enquiry lang="zh" service="tutoring" >}}
 
-{{< service-booking lang="zh" >}}
+## 预约咨询 | Schedule a consultation
+
+可先预约 **1 小时咨询（人民币 200 元或 30 美元）**，讨论科目、目标与学习计划。正式辅导课程为 **200–500 元人民币 / 小时**，按课程确认；可通过支付宝或 Wise 付款。
+
+Book a **1-hour consultation for RMB 200 or USD 30** to discuss your subjects, goals and learning plan. Tutoring lessons cost **RMB 200–500 per hour**, agreed for your course.
+
+{{< service-booking lang="zh" kind="consultation" >}}
 
 如需其他时长、连续课程或其他时区安排，请 [通过电话、微信或邮件联系我 | Contact me]({{< relref "/services/" >}}#contact)。
 
