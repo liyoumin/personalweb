@@ -1,6 +1,6 @@
 ---
-title: 农业科技研发、网站开发、学术与财税服务 | AgTech, Web Development, Academic & Financial Services
-summary: 智慧灌溉、农业无人机、农业专利申请支持，兼顾数据、学术与财税需求。 | Practical agricultural R&D, patent application support, data analysis, academic editing, and accounting services.
+title: 农业科技研发、网站开发、学术支持与财税服务 | AgTech, Web Development, Academic Support & Financial Services
+summary: 智慧灌溉、农业无人机、农业科技专利申请支持，兼顾数据、学术出版服务与财税需求。 | Practical agricultural R&D, patent application support, data analysis, academic editing, and accounting services.
 date: 2024-12-16
 type: docs
 weight: 40
@@ -32,7 +32,7 @@ Professional, personalized support for agricultural technology, research, and bu
 
 ## 网站开发与维护、大数据处理与编程培训 | Web development, data & coding
 
-提供企业与学术网站开发维护、ArcGIS 与 ArcPy 空间数据可视化、GeoAI 应用，以及 ChatGPT、Claude、Gemini 等人工智能账号租用。
+提供商业与学术网站开发维护、ArcGIS 与 ArcPy 空间数据可视化、GeoAI 应用，以及 ChatGPT、Claude、Gemini 等人工智能账号租用。
 
 I build and maintain business and academic websites, create maps with ArcGIS and ArcPy, and support GeoAI projects.
 
@@ -46,7 +46,7 @@ I build and maintain business and academic websites, create maps with ArcGIS and
 
 **English**: Language editing, structural revision, response-to-reviewer support, and journal submission guidance for academic manuscripts and technical reports. Authors retain responsibility for their research, analysis, and final submission.
 
-## 企业个体财税与外贸财务 | Business, individual tax & trade
+## 财税与外贸财务 | Business, individual tax & trade
 
 **中文**：为企业、个体经营者及个人提供账务整理、报表编制、预算规划、税务申报材料及退税流程支持，并协助跨境外贸财务核算和国际结算。具体服务范围按所在地、业务需求和适用要求确认。
 
@@ -70,7 +70,7 @@ I build and maintain business and academic websites, create maps with ArcGIS and
 
 ## 汽车电机控制与嵌入式开发 | Motor control & embedded C++
 
-**中文**：新能源汽车及工业电机的编码配置、固件升级、故障诊断与修复，以及基于 **C++** 的单片机（MCU）开发和无线遥控系统设计。
+**中文**：家用汽车电机的编码配置、固件升级、故障诊断与修复，以及基于 **C++** 的单片机（MCU）开发和无线遥控系统设计。
 
 **English**: Coding and configuration, firmware upgrades, fault diagnostics and repair for automotive and industrial electric motor systems, plus **C++ microcontroller programming** and wireless remote-control system development.
 
