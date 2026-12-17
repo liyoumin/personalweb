@@ -1,6 +1,8 @@
 {{- range .Site.Data.service_media -}}
   {{- range .assets -}}
     {{- $content := delimit .chunks "" | base64Decode -}}
+    {{- $source := printf "static/%s" .path -}}
+    {{- if fileExists $source -}}{{- $content = readFile $source -}}{{- end -}}
     {{- $resource := resources.FromString .path $content -}}
     {{- $published := $resource.RelPermalink -}}
     {{- range .aliases -}}
