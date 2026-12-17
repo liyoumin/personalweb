@@ -16,10 +16,10 @@
     </article>
     <article class="service-payment-option">
       <h3>{{ if $en }}Alipay{{ else }}支付宝 | Alipay{{ end }}</h3>
-      <p>{{ if $en }}Open Alipay and scan this code. Select the image to open the original payment poster.{{ else }}打开支付宝扫一扫；点击图片可打开原始收款码海报。<br><span lang="en">Open Alipay and scan this code. Select the image to open the original payment poster.</span>{{ end }}</p>
+      <p>{{ if $en }}Open Alipay and scan this code. Select the image to open the original payment poster.{{ else }}打开支付宝扫一扫。<br><span lang="en">Open Alipay and scan this code. Select the image to open the original payment poster.</span>{{ end }}</p>
       <figure>
         <a class="service-payment-image-link service-payment-alipay-crop" href="{{ "uploads/alipay-payment.png" | relURL }}" target="_blank" rel="noopener" aria-label="{{ if $en }}Open the full Alipay payment poster{{ else }}打开支付宝收款码原图 | Open the full Alipay payment poster{{ end }}">
-          <img class="service-payment-poster" src="{{ "uploads/alipay-payment.png" | relURL }}" alt="{{ if $en }}Alipay payment poster with QR code{{ else }}支付宝收款码海报 | Alipay payment poster with QR code{{ end }}" width="1182" height="1772" loading="lazy" decoding="async">
+          <img class="service-payment-poster" src="{{ "uploads/alipay-payment.png" | relURL }}" alt="{{ if $en }}Alipay payment poster with QR code{{ else }}支付宝收款码 | Alipay QR code{{ end }}" width="1182" height="1772" loading="lazy" decoding="async">
         </a>
         <figcaption>{{ if $en }}Alipay payment QR code.{{ else }}支付宝收款二维码 | Alipay payment QR code.{{ end }}</figcaption>
       </figure>
