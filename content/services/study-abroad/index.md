@@ -5,10 +5,10 @@ date: 2026-12-16
 type: docs
 weight: 20
 service_label: 留学申请 · Graduate admissions
-service_price: RMB 200 / USD 30 咨询 · ¥500–6,000 申请套餐 / packages
+service_price: RMB 200 / USD 30 咨询 · ¥500–8,000 申请套餐 / packages
 service_language: 中文 / English
 service_highlight: Erasmus Mundus 奖学金 · 美国全额资助博士经历 | Scholarship and funded PhD experience
-service_policy: "获博士录取但未获约定资助，退80%约定申请服务费 | PhD offer without agreed funding: 80% service-fee refund"
+service_policy: "未获博士录取, 退80%约定申请服务费 | PhD offer without funding: 80% service-fee refund"
 service_cta: 了解申请与保障 | Explore support & terms
 offer_gallery:
   - file: purdue-offer
@@ -16,7 +16,7 @@ offer_gallery:
     caption: "2024 年录取：年薪 $30,000、学费减免 $35,650、保险补贴 $1,755.83，首年资助总价值约 $67,405.83。 | 2024 offer: $30,000 salary, $35,650 tuition remission and $1,755.83 insurance contribution; approximately $67,405.83 in first-year support."
   - file: uf-assistantship
     title: 佛罗里达大学助研资助 | UF assistantship
-    caption: "年津贴（含暑期）$29,446.15、学费约 $19,500，另有医疗保险。 | Annual stipend including summer: $29,446.15, approximately $19,500 tuition and health insurance."
+    caption: "年津贴（含暑期）$32000、学费+医疗保险。 | Annual stipend including summer: $32000, tuition + health insurance."
   - file: uf-grinter
     title: 佛罗里达大学 Grinter 奖学金 | UF Grinter Fellowship
     caption: "$2,125，分 2024 年秋季及 2025 年春季发放。 | $2,125, split between fall 2024 and spring 2025."
@@ -37,11 +37,8 @@ Drawing on my **Erasmus Mundus scholarship and funded doctoral study in the Unit
 
 [查看获奖记录 | View awards]({{< relref "/experience" >}}#awards)
 
-## 我的录取与资助经历 | My offer and scholarship
+## 成功的录取与资助经历 | Successful offer and scholarship cases
 
-相册保留录取、津贴与奖学金金额，已遮盖生日、院系及私人信息。The gallery keeps the offer and funding amounts visible while redacting birthdays, departments and private details.
-
-{{< service-offers >}}
 
 [查看完整获奖记录 | View all awards]({{< relref "/experience" >}}#awards)
 
@@ -54,9 +51,14 @@ Drawing on my **Erasmus Mundus scholarship and funded doctoral study in the Unit
 
 ## 费用与服务承诺 | Pricing & commitments
 
-- **一对一咨询：人民币 200 元或 30 美元；申请套餐：人民币 500–6,000 元。** 套餐按学位、申请数量及服务范围报价。 **Consultation: RMB 200 or USD 30. Application packages: RMB 500–6,000**, depending on degree, program count and scope.
-- **全奖博士申请**：获得录取但未获得约定资助时，**退还约定申请服务费的 80%**。 **Funded PhD applications**: an offer without the agreed funding support qualifies for an **80% refund of the agreed application service fee**.
-- **硕士申请**：按书面套餐条款，**保障 QS 或 THE 前 200 高校录取**；以 **50% 及以上录取项目提供奖学金或资助**为目标。 **Master's applications**: **guaranteed admission to a QS or THE top-200 university** under the written package terms, with a funding target of **50% or more of admitted programs offering scholarships or funding**.
+- **一对一咨询：人民币 200 元或 30 美元；申请套餐：人民币 500–6,000 元。** 套餐按学位、申请数量及服务范围报价。
+- **Consultation: RMB 200 or USD 30. Application packages: RMB 500–6,000**, depending on degree, program count and scope.
+
+- **全奖博士申请**：获得录取但未获得约定资助时，**退还约定申请服务费的 80%**。
+- **Funded PhD applications**: an offer without the agreed funding support qualifies for an **80% refund of the agreed application service fee**.
+  
+- **硕士申请**：按书面套餐条款，**保障 QS 或 THE 前 200 高校录取**；以 **50% 及以上录取项目提供奖学金或资助**为目标。
+- **Master's applications**: **guaranteed admission to a QS or THE top-200 university** under the written package terms, with a funding target of **50% or more of admitted programs offering scholarships or funding**.
 
 开始前书面确认目标院校、排名版本、申请范围、资助标准、费用及退款条件；硕士录取目标未达成时的处理方式亦以书面约定为准。院校独立决定录取与资助。
 
