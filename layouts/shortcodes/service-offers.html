@@ -12,11 +12,10 @@
     <figure class="service-gallery-slide" data-gallery-slide>
       {{ if $available }}
       <a href="{{ printf "uploads/%s.pdf" $offer.file | relURL }}" target="_blank" rel="noopener">
-        <img src="{{ printf "uploads/%s.png" $offer.file | relURL }}" alt="{{ $offer.title }}；生日、院系及私人信息已遮盖 | Birthday, department and private details redacted" loading="{{ if eq $index 0 }}eager{{ else }}lazy{{ end }}" decoding="async" width="1600" height="1800">
+        <img src="{{ printf "uploads/%s.png" $offer.file | 
       </a>
       {{ end }}
-      <figcaption><strong>{{ $offer.title }}</strong><br>{{ $offer.caption }}{{ if $available }}<br><a href="{{ printf "uploads/%s.pdf" $offer.file | relURL }}" target="_blank" rel="noopener">打开已遮盖信息的 PDF | Open redacted PDF ↗</a>{{ end }}</figcaption>
-    </figure>
+      <figcaption><strong>{{ $offer.title }}</strong><br>{{ $offer.caption }}{{ if $available }}<br><a href="{{ printf "uploads/%s.pdf" $offer.file | 
     {{ end }}
   </div>
 </section>
