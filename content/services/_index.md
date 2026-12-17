@@ -54,25 +54,13 @@ sections:
           </div>
           <input type="hidden" name="_subject" value="Website service enquiry">
           <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_next" value="https://liyoumin.github.io/personalweb/services/#consultation">
+          <input type="hidden" name="_next" value="https://liyoumin.github.io/personalweb/services/#enquiry">
           <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="service-booking-button" type="submit">发送咨询 | Send enquiry</button>
           <p class="service-booking-note">咨询将发送至 liyoumin@ufl.edu。 | Your enquiry is emailed to liyoumin@ufl.edu.</p>
           <p data-enquiry-status role="status" aria-live="polite"></p>
           <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>通过邮件发送 | Send using your email app</a>
         </form>
-    design:
-      columns: '1'
-  - block: markdown
-    id: consultation
-    content:
-      title: 预约咨询 | Book a consultation
-      text: |-
-        <div class="service-booking service-overview-booking">
-          <p><strong>60 min · RMB 200 / USD 30</strong><br>每周 7 天、24 小时均可在线预约；请在日历中选择可用时段。<br>Book online 24/7; choose an available time in the calendar (Beijing: UTC+8).</p>
-          <a class="service-booking-button" href="https://scheduler.zoom.us/youmin-li/youmin-services" target="_blank" rel="noopener noreferrer">选择时间 | Choose a time →</a>
-          <p class="service-booking-note">Zoom 自动邮件发送专属会议链接，预约后跳转至 <a href="https://wise.com/pay/me/youminl4">Wise 付款</a>。<br>Zoom emails your unique meeting link and redirects you to Wise for payment.</p>
-        </div>
     design:
       columns: '1'
   - block: collection
