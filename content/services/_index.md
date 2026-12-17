@@ -1,6 +1,6 @@
 ---
 title: Services I can provide for you
-summary: 专业定制，预算友好。英语、高考数学、奥数辅导、硕博申请、旅行远足向导及农业科技与专业咨询。 | Professional, personalized, budget-friendly tutoring, admissions, Beijing tours, and agricultural technology services.
+summary: 专业定制，预算友好。英语、高考数学、奥数辅导、硕博申请、旅行远足向导及农业科技与专业咨询。 | Professional, personalized, budget-friendly academic consultation and supports in agriculture and economics, tours and guidence, and agricultural technology services.
 type: landing
 
 cascade:
@@ -18,7 +18,7 @@ sections:
       text: |-
         <div class="service-hero">
           <p lang="zh">为您提供专业的英语与数学辅导、硕博申请、旅行向导及农业科技与专业咨询。结合国际学习经历与专业资质，按你的目标、时间和预算定制服务。</p>
-          <p lang="en">Youmin Li provides tutoring, graduate admissions guidance, Beijing tours and hiking guidence, and agricultural technology and professional consulting. International experience and certified expertise inform practical, personalized services for individuals and businesses, with pricing tailored to your scope and budget.</p>
+          <p lang="en">We can provide professional academic supports, tours and hiking guidence, agricultural technology and professional consulting. Checking detail services in below 4 sections. International experience and certified expertise inform practical, personalized services for individuals and businesses, with pricing tailored to your scope and budget.</p>
           <details><summary>背景与资质 | Background & qualifications</summary>
             <p>美国、英国、比利时、德国、韩国首尔学习经历；旅行超过 30 个国家。<br>Studies in the USA, UK, Belgium, Germany and Seoul, South Korea; traveled over 30 countries.</p>
             <p>985 高校本科 · Erasmus Mundus 奖学金硕士 · 美国资助博士研究 · GRE 332 · TOEFL 104<br>985 bachelor's degree · Erasmus Mundus-funded master's · Funded US doctoral research.</p>
