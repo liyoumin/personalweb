@@ -1,6 +1,6 @@
 ---
-title: services I can provide for you
-summary: 专业定制，预算友好。英语与数学辅导、硕博申请、北京私享旅行及农业科技与专业咨询。 | Professional, personalized, budget-friendly tutoring, admissions, Beijing tours, and agricultural technology services.
+title: Services I can provide for you
+summary: 专业定制，预算友好。英语、高考数学、奥数辅导、硕博申请、旅行远足向导及农业科技与专业咨询。 | Professional, personalized, budget-friendly tutoring, admissions, Beijing tours, and agricultural technology services.
 type: landing
 
 cascade:
@@ -17,12 +17,12 @@ sections:
       subtitle: 专业服务 · 个性定制 | Professional services, tailored to you
       text: |-
         <div class="service-hero">
-          <p lang="zh">李友民为个人与企业提供英语与数学辅导、硕博申请、北京私享旅行及农业科技与专业咨询。结合国际学习经历与专业资质，按你的目标、时间和预算定制服务。</p>
-          <p lang="en">Youmin Li provides tutoring, graduate admissions guidance, private Beijing tours, and agricultural technology and professional consulting. International experience and certified expertise inform practical, personalized services for individuals and businesses, with pricing tailored to your scope and budget.</p>
+          <p lang="zh">为您提供专业的英语与数学辅导、硕博申请、旅行向导及农业科技与专业咨询。结合国际学习经历与专业资质，按你的目标、时间和预算定制服务。</p>
+          <p lang="en">Youmin Li provides tutoring, graduate admissions guidance, Beijing tours and hiking guidence, and agricultural technology and professional consulting. International experience and certified expertise inform practical, personalized services for individuals and businesses, with pricing tailored to your scope and budget.</p>
           <details><summary>背景与资质 | Background & qualifications</summary>
-            <p>美国、英国、比利时、德国、韩国首尔学习经历；旅行超过 30 个国家。<br>Studies in the USA, UK, Belgium, Germany and Seoul, South Korea; travel in over 30 countries.</p>
+            <p>美国、英国、比利时、德国、韩国首尔学习经历；旅行超过 30 个国家。<br>Studies in the USA, UK, Belgium, Germany and Seoul, South Korea; traveled over 30 countries.</p>
             <p>985 高校本科 · Erasmus Mundus 奖学金硕士 · 美国资助博士研究 · GRE 332 · TOEFL 104<br>985 bachelor's degree · Erasmus Mundus-funded master's · Funded US doctoral research.</p>
-            <p>高中数学教师资格 · 初级会计资格 · 外经贸业务员专业证书 · 美国无人机执飞资质<br>High-school mathematics teaching, accounting, foreign trade and U.S. drone pilot qualifications.</p>
+            <p>高中数学教师资格 · 初级会计资格 · 外经贸业务员专业证书 · 美国FAA无人机执飞资质<br>High-school mathematics teaching, accounting, foreign trade and FAA remote pilot qualifications.</p>
             <p><a href="https://liyoumin.github.io/personalweb/experience/#awards">获奖记录 · Awards</a> · <a href="https://liyoumin.github.io/personalweb/project/scikit/">智能灌溉项目 · Smart irrigation</a></p>
           </details>
         </div>
@@ -40,7 +40,7 @@ sections:
                 <option value="">请选择 | Please select</option>
                 <option>英语与数学辅导 | English & mathematics tutoring</option>
                 <option>硕博申请 | Graduate admissions</option>
-                <option>Beijing private tours</option>
+                <option>Beijing tours hiking guider </option>
                 <option>农业科技与专业咨询 | AgTech & professional consulting</option>
                 <option>其他咨询 | Other enquiry</option>
               </select>
@@ -57,7 +57,6 @@ sections:
           <input type="hidden" name="_next" value="https://liyoumin.github.io/personalweb/services/#enquiry">
           <input type="text" name="_honey" class="service-enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="service-booking-button" type="submit">发送咨询 | Send enquiry</button>
-          <p class="service-booking-note">咨询将发送至 liyoumin@ufl.edu。 | Your enquiry is emailed to liyoumin@ufl.edu.</p>
           <p data-enquiry-status role="status" aria-live="polite"></p>
           <a data-enquiry-fallback href="mailto:liyoumin@ufl.edu" hidden>通过邮件发送 | Send using your email app</a>
         </form>
@@ -65,7 +64,7 @@ sections:
       columns: '1'
   - block: collection
     content:
-      title: 四项专业服务 | Explore the four services
+      title: 四大板块专业服务 | Explore the four services
       count: 4
       filters:
         folders:
@@ -83,8 +82,8 @@ sections:
         <div class="service-contact">
           <div class="service-contact-details">
             <address>
-              <p><strong>中国 · 北京 | Beijing, China</strong><br>北京市海淀区金码大厦<br><span lang="en">Jinma Building, Haidian District, Beijing</span></p>
-              <p><strong>美国 · 盖恩斯维尔 | Gainesville, USA</strong><br>2800 SW Williston Rd, Gainesville, FL 32608, USA</p>
+              <p><strong>中国 · 北京 | Beijing, China</strong><br>北京市海淀区学院路金码大厦<br><span lang="en">Jinma Building, Haidian District, Beijing</span></p>
+              <p><strong>美国 · 佛罗里达 | Gainesville, USA</strong><br>2800 SW Williston Rd, Gainesville, FL 32608, USA</p>
               <p><strong>电话 | Phone</strong><br><a href="tel:+8615693336844">+86 15693336844</a><br><a href="tel:+13527099750">+1 3527099750</a></p>
               <p><strong>邮件 | Email</strong><br><a href="mailto:liyoumin@ufl.edu">liyoumin@ufl.edu</a></p>
             </address>
